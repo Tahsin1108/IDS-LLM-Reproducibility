@@ -1,0 +1,4 @@
+metric,A_model,B_model,difference_B_minus_A,ci_low,ci_high,note
+events,74266,74266,,,,"B test set (leakage-controlled), both models scored on the same events"
+accuracy,0.99499,0.99460,-0.00039,,,"A-model only correct on 37 events, B-model only on 8; exact McNemar p = 1.5e-05"
+macro_f1,0.7414,0.7374,-0.0039,-0.0096,0.0005,"stratified paired bootstrap, 1000 resamples"

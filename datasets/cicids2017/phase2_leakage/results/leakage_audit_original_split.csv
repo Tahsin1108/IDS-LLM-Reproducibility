@@ -1,0 +1,11 @@
+,value
+sampled_rows,400000.0
+train_rows,320000.0
+test_rows,80000.0
+duplicate_feature_rows_within_train,14889.0
+duplicate_feature_rows_within_test,2131.0
+test_rows_with_exact_feature_match_in_train,5428.0
+test_rows_with_exact_feature_match_in_train_pct,6.784999999999999
+test_rows_with_near_match_in_train,8887.0
+test_rows_with_near_match_in_train_pct,11.10875
+feature_patterns_with_conflicting_labels,31.0

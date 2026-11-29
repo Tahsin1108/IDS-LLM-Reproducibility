@@ -1,0 +1,5 @@
+subset,events,accuracy,macro_f1
+test rows seen in training (exact),5428,0.9981577008106116,0.9990403559205216
+test rows not seen in training,74572,0.9950115324786784,0.741360233215336
+test rows with near match in training,8887,0.9972994261280522,0.9406577107161872
+test rows with no near match,71113,0.994965758722034,0.7413136831670935

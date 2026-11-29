@@ -1,0 +1,5 @@
+protocol,train_rows_before,test_rows_before,train_supervised_duplicates_removed,test_supervised_duplicates_removed,test_rows_overlapping_train_removed,train_rows_after,test_rows_after,train_ambiguous_feature_groups,test_ambiguous_feature_groups
+B,320000,80000,14865,2131,3603,305135,74266,24,0
+B_near,320000,80000,24734,3323,6020,295266,70657,46,0
+C,320000,80000,14645,2898,3056,305355,74046,23,1
+D,322432,80608,14931,2133,3580,307501,74895,24,0
