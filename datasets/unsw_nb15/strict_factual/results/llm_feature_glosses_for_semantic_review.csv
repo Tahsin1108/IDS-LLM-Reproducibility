@@ -1,0 +1,82 @@
+configuration_id,event_id,feature,expansion_written_by_llm
+A1_unconstrained_full,UNSW-OFFICIAL-10015,service_http,not http
+A1_unconstrained_full,UNSW-OFFICIAL-54114,spkts,packets sent
+A1_unconstrained_full,UNSW-OFFICIAL-54114,dbytes,bytes received
+A1_unconstrained_full,UNSW-OFFICIAL-54114,sloss,lost packets
+A1_unconstrained_full,UNSW-OFFICIAL-54114,sbytes,bytes sent
+A1_unconstrained_full,UNSW-OFFICIAL-54114,dpkts,packets received
+A3_constrained_full,UNSW-OFFICIAL-1468,sttl,State Time to Live
+A3_constrained_full,UNSW-OFFICIAL-1468,sloss,State Loss
+A3_constrained_full,UNSW-OFFICIAL-1468,sbytes,State Bytes Sent
+A3_constrained_full,UNSW-OFFICIAL-1468,dbytes,Destination Bytes Sent
+A3_constrained_full,UNSW-OFFICIAL-1468,spkts,State Packets Sent
+A3_constrained_full,UNSW-OFFICIAL-17774,sttl,Stage Time
+A3_constrained_full,UNSW-OFFICIAL-17774,sbytes,Size of Bytes Sent
+A3_constrained_full,UNSW-OFFICIAL-17774,sload,Size of Bytes Loaded
+A3_constrained_full,UNSW-OFFICIAL-17774,smean,Mean Size of Bytes
+A3_constrained_full,UNSW-OFFICIAL-17774,dbytes,Difference in Bytes
+A3_constrained_full,UNSW-OFFICIAL-33218,sttl,State Transition Time
+A3_constrained_full,UNSW-OFFICIAL-33218,ct_state_ttl,CT State Transition Time
+A3_constrained_full,UNSW-OFFICIAL-33218,dttl,Data Transition Time
+A3_constrained_full,UNSW-OFFICIAL-33218,dmean,Data Mean
+A3_constrained_full,UNSW-OFFICIAL-33218,dinpkt,Data In-Packet
+A3_constrained_full,UNSW-OFFICIAL-34555,sttl,State Transition Time Limit
+A3_constrained_full,UNSW-OFFICIAL-34555,ct_state_ttl,CT State Transition Time Limit
+A3_constrained_full,UNSW-OFFICIAL-34555,dload,Download Size
+A3_constrained_full,UNSW-OFFICIAL-34555,dttl,Download Time Limit
+A3_constrained_full,UNSW-OFFICIAL-34555,dmean,Download Mean Size
+A3_constrained_full,UNSW-OFFICIAL-43864,stcpb,TCP Connections
+A3_constrained_full,UNSW-OFFICIAL-43864,sbytes,Bytes Sent
+A3_constrained_full,UNSW-OFFICIAL-43864,ct_dst_src_ltm,LTM Destination
+A3_constrained_full,UNSW-OFFICIAL-43864,service_-,Service
+A3_constrained_full,UNSW-OFFICIAL-43864,dmean,Mean of Data
+A3_constrained_full,UNSW-OFFICIAL-43895,sttl,Seconds to Live
+A3_constrained_full,UNSW-OFFICIAL-43895,smean,Standard Mean Deviation
+A3_constrained_full,UNSW-OFFICIAL-43895,sbytes,Size of the File
+A3_constrained_full,UNSW-OFFICIAL-43895,dbytes,Data Size in Bytes
+A3_constrained_full,UNSW-OFFICIAL-43895,dpkts,Number of Packets
+A3_constrained_full,UNSW-OFFICIAL-44001,sttl,State Time
+A3_constrained_full,UNSW-OFFICIAL-44001,dbytes,Data Bytes
+A3_constrained_full,UNSW-OFFICIAL-44001,dloss,Data Loss
+A3_constrained_full,UNSW-OFFICIAL-44001,dpkts,Data Packets
+A3_constrained_full,UNSW-OFFICIAL-44001,sbytes,Session Bytes
+A3_constrained_full,UNSW-OFFICIAL-45818,sttl,State Time Limit
+A3_constrained_full,UNSW-OFFICIAL-45818,dbytes,Data Bytes
+A3_constrained_full,UNSW-OFFICIAL-45818,dpkts,Data Packets
+A3_constrained_full,UNSW-OFFICIAL-45818,dloss,Data Loss
+A3_constrained_full,UNSW-OFFICIAL-45818,sbytes,Session Bytes
+A3_constrained_full,UNSW-OFFICIAL-46335,sttl,State Transition Time
+A3_constrained_full,UNSW-OFFICIAL-46335,proto_tcp,Protocol
+A3_constrained_full,UNSW-OFFICIAL-46335,tcprtt,TCP Round Trip Time
+A3_constrained_full,UNSW-OFFICIAL-46335,dttl,Data Transfer Time
+A3_constrained_full,UNSW-OFFICIAL-46335,swin,Service Window
+A3_constrained_full,UNSW-OFFICIAL-49959,sttl,State Time
+A3_constrained_full,UNSW-OFFICIAL-49959,dbytes,Data Bytes
+A3_constrained_full,UNSW-OFFICIAL-49959,dloss,Data Loss
+A3_constrained_full,UNSW-OFFICIAL-49959,dpkts,Data Packets
+A3_constrained_full,UNSW-OFFICIAL-49959,sbytes,Session Bytes
+A3_constrained_full,UNSW-OFFICIAL-50400,sttl,State Time
+A3_constrained_full,UNSW-OFFICIAL-50400,dbytes,Data Bytes
+A3_constrained_full,UNSW-OFFICIAL-50400,dloss,Data Loss
+A3_constrained_full,UNSW-OFFICIAL-50400,dpkts,Data Packets
+A3_constrained_full,UNSW-OFFICIAL-50400,sbytes,Session Bytes
+A3_constrained_full,UNSW-OFFICIAL-56041,sttl,Time to Live
+A3_constrained_full,UNSW-OFFICIAL-56041,dbytes,Data Bytes
+A3_constrained_full,UNSW-OFFICIAL-56041,dmean,Data Mean
+A3_constrained_full,UNSW-OFFICIAL-56041,dload,Data Load
+A3_constrained_full,UNSW-OFFICIAL-56041,dloss,Data Loss
+A3_constrained_full,UNSW-OFFICIAL-59292,sttl,Seconds to Live
+A3_constrained_full,UNSW-OFFICIAL-59292,dmean,Average Packet Size
+A3_constrained_full,UNSW-OFFICIAL-59292,dbytes,Total Bytes Sent
+A3_constrained_full,UNSW-OFFICIAL-59292,dpkts,Total Packets Sent
+A3_constrained_full,UNSW-OFFICIAL-59292,dloss,Total Losses
+A3_constrained_full,UNSW-OFFICIAL-63399,sttl,Session Duration
+A3_constrained_full,UNSW-OFFICIAL-63399,dbytes,Data Bytes
+A3_constrained_full,UNSW-OFFICIAL-63399,dmean,Data Mean
+A3_constrained_full,UNSW-OFFICIAL-63399,dloss,Data Loss
+A3_constrained_full,UNSW-OFFICIAL-63399,dpkts,Data Packets
+A3_constrained_full,UNSW-OFFICIAL-70047,sttl,State Time
+A3_constrained_full,UNSW-OFFICIAL-70047,dinpkt,Data In Packets
+A3_constrained_full,UNSW-OFFICIAL-70047,sbytes,Data Sent Bytes
+A3_constrained_full,UNSW-OFFICIAL-70047,dpkts,Data Packets
+A3_constrained_full,UNSW-OFFICIAL-70047,smean,Data Sent Mean

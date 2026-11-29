@@ -1,0 +1,31 @@
+Metric,Comparison,Only first passes,Only second passes,Exact McNemar p,Holm-adjusted p,Significant (alpha=0.05)
+All five R2 checks pass,A0 Template vs A1 Unconstrained,243,0,1.41e-73,1.41e-72,True
+All five R2 checks pass,A0 Template vs A2 No SHAP,159,0,2.74e-48,1.92e-47,True
+All five R2 checks pass,A0 Template vs A3 Full Evidence,60,0,1.73e-18,8.67e-18,True
+All five R2 checks pass,A0 Template vs A4 Verified,0,0,1.00e+00,1.00e+00,False
+All five R2 checks pass,A1 Unconstrained vs A2 No SHAP,10,94,2.87e-18,8.67e-18,True
+All five R2 checks pass,A1 Unconstrained vs A3 Full Evidence,5,188,3.47e-49,2.77e-48,True
+All five R2 checks pass,A1 Unconstrained vs A4 Verified,0,243,1.41e-73,1.41e-72,True
+All five R2 checks pass,A2 No SHAP vs A3 Full Evidence,26,125,1.00e-16,2.00e-16,True
+All five R2 checks pass,A2 No SHAP vs A4 Verified,0,159,2.74e-48,1.92e-47,True
+All five R2 checks pass,A3 Full Evidence vs A4 Verified,0,60,1.73e-18,8.67e-18,True
+Extended check passes,A0 Template vs A1 Unconstrained,249,0,2.21e-75,2.21e-74,True
+Extended check passes,A0 Template vs A2 No SHAP,165,0,4.28e-50,3.42e-49,True
+Extended check passes,A0 Template vs A3 Full Evidence,72,0,4.24e-22,2.12e-21,True
+Extended check passes,A0 Template vs A4 Verified,0,0,1.00e+00,1.00e+00,False
+Extended check passes,A1 Unconstrained vs A2 No SHAP,11,95,7.73e-18,2.32e-17,True
+Extended check passes,A1 Unconstrained vs A3 Full Evidence,7,184,1.09e-45,6.54e-45,True
+Extended check passes,A1 Unconstrained vs A4 Verified,0,249,2.21e-75,2.21e-74,True
+Extended check passes,A2 No SHAP vs A3 Full Evidence,29,122,9.02e-15,1.80e-14,True
+Extended check passes,A2 No SHAP vs A4 Verified,0,165,4.28e-50,3.42e-49,True
+Extended check passes,A3 Full Evidence vs A4 Verified,0,72,4.24e-22,2.12e-21,True
+Correct attack stage,A0 Template vs A1 Unconstrained,228,0,4.64e-69,4.64e-68,True
+Correct attack stage,A0 Template vs A2 No SHAP,159,0,2.74e-48,2.19e-47,True
+Correct attack stage,A0 Template vs A3 Full Evidence,59,0,3.47e-18,1.73e-17,True
+Correct attack stage,A0 Template vs A4 Verified,0,0,1.00e+00,1.00e+00,False
+Correct attack stage,A1 Unconstrained vs A2 No SHAP,10,79,1.87e-14,3.75e-14,True
+Correct attack stage,A1 Unconstrained vs A3 Full Evidence,5,174,3.89e-45,2.33e-44,True
+Correct attack stage,A1 Unconstrained vs A4 Verified,0,228,4.64e-69,4.64e-68,True
+Correct attack stage,A2 No SHAP vs A3 Full Evidence,25,125,3.41e-17,1.02e-16,True
+Correct attack stage,A2 No SHAP vs A4 Verified,0,159,2.74e-48,2.19e-47,True
+Correct attack stage,A3 Full Evidence vs A4 Verified,0,59,3.47e-18,1.73e-17,True

@@ -1,0 +1,41 @@
+Metric,Configuration,Correct predictions (n=150),Misclassified (n=150),Fisher exact p
+All five R2 checks pass,A0 Template,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+All five R2 checks pass,A1 Unconstrained,"28.7% [22.0, 36.4]","9.3% [5.6, 15.1]",0.0
+All five R2 checks pass,A2 No SHAP,"51.3% [43.4, 59.2]","42.7% [35.0, 50.7]",0.165
+All five R2 checks pass,A3 Full Evidence,"86.7% [80.3, 91.2]","73.3% [65.7, 79.8]",0.0058
+All five R2 checks pass,A4 Verified,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+"Correct predicted label, no conflict",A0 Template,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+"Correct predicted label, no conflict",A1 Unconstrained,"91.3% [85.7, 94.9]","99.3% [96.3, 99.9]",0.0015
+"Correct predicted label, no conflict",A2 No SHAP,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+"Correct predicted label, no conflict",A3 Full Evidence,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+"Correct predicted label, no conflict",A4 Verified,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+"Correct attack stage, no conflict",A0 Template,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+"Correct attack stage, no conflict",A1 Unconstrained,"38.0% [30.6, 46.0]","10.0% [6.2, 15.8]",0.0
+"Correct attack stage, no conflict",A2 No SHAP,"51.3% [43.4, 59.2]","42.7% [35.0, 50.7]",0.165
+"Correct attack stage, no conflict",A3 Full Evidence,"87.3% [81.1, 91.7]","73.3% [65.7, 79.8]",0.0034
+"Correct attack stage, no conflict",A4 Verified,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+"Correct action, no unsupported remediation",A0 Template,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+"Correct action, no unsupported remediation",A1 Unconstrained,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+"Correct action, no unsupported remediation",A2 No SHAP,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+"Correct action, no unsupported remediation",A3 Full Evidence,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+"Correct action, no unsupported remediation",A4 Verified,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+"Correct risk score, no conflict",A0 Template,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+"Correct risk score, no conflict",A1 Unconstrained,"99.3% [96.3, 99.9]","100.0% [97.5, 100.0]",1.0
+"Correct risk score, no conflict",A2 No SHAP,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+"Correct risk score, no conflict",A3 Full Evidence,"100.0% [97.5, 100.0]","98.7% [95.3, 99.6]",0.4983
+"Correct risk score, no conflict",A4 Verified,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+Only in-evidence features,A0 Template,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+Only in-evidence features,A1 Unconstrained,"92.0% [86.5, 95.4]","84.0% [77.3, 89.0]",0.0495
+Only in-evidence features,A2 No SHAP,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+Only in-evidence features,A3 Full Evidence,"99.3% [96.3, 99.9]","100.0% [97.5, 100.0]",1.0
+Only in-evidence features,A4 Verified,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+Extended check passes,A0 Template,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+Extended check passes,A1 Unconstrained,"27.3% [20.8, 35.0]","6.7% [3.7, 11.8]",0.0
+Extended check passes,A2 No SHAP,"49.3% [41.4, 57.3]","40.7% [33.1, 48.7]",0.1636
+Extended check passes,A3 Full Evidence,"82.7% [75.8, 87.9]","69.3% [61.5, 76.2]",0.0099
+Extended check passes,A4 Verified,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+Sensitivity: R2 checks with stage named explicitly,A0 Template,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0
+Sensitivity: R2 checks with stage named explicitly,A1 Unconstrained,"15.3% [10.4, 22.0]","4.7% [2.3, 9.3]",0.0033
+Sensitivity: R2 checks with stage named explicitly,A2 No SHAP,"31.3% [24.5, 39.1]","37.3% [30.0, 45.3]",0.3307
+Sensitivity: R2 checks with stage named explicitly,A3 Full Evidence,"78.0% [70.7, 83.9]","70.7% [62.9, 77.4]",0.186
+Sensitivity: R2 checks with stage named explicitly,A4 Verified,"100.0% [97.5, 100.0]","100.0% [97.5, 100.0]",1.0

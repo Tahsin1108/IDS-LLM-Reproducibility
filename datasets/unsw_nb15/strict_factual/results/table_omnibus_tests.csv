@@ -1,0 +1,4 @@
+Metric,Cochran's Q,df,p
+All five R2 checks pass,659.49,4,2.05e-141
+Extended check passes,664.38,4,1.80e-142
+Correct attack stage,625.39,4,4.96e-134

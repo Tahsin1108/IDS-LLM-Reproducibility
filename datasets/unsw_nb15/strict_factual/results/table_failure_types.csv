@@ -1,0 +1,13 @@
+category,A0 Template,A1 Unconstrained,A2 No SHAP,A3 Full Evidence,A4 Verified
+confidence contradicted,0,2,0,0,0
+confidence not stated,0,0,45,0,0
+direction flipped,0,5,0,5,0
+fabricated indicator,0,1,0,0,0
+features not in evidence,0,36,0,1,0
+human review misstated,0,0,2,3,0
+label not stated,0,14,0,0,0
+policy zone not stated,0,4,1,9,0
+refers to unobserved,0,2,0,0,0
+risk score not stated,0,1,0,2,0
+risk wording contradicts zone,0,5,0,0,0
+stage not stated,0,228,159,59,0

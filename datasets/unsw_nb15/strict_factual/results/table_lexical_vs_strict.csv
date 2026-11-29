@@ -1,0 +1,6 @@
+Configuration,Original lexical unsupported-claim indicator,Strict: fails at least one R2 check,Strict: fails extended check,"Strict: contradicts the evidence (any conflict, reversal or fabrication)",Strict: omits a required fact only
+A0 Template,"0.0% [0.0, 1.3]","0.0% [0.0, 1.3]","0.0% [0.0, 1.3]","0.0% [0.0, 1.3]","0.0% [0.0, 1.3]"
+A1 Unconstrained,"91.0% [87.2, 93.7]","81.0% [76.2, 85.0]","83.0% [78.3, 86.8]","16.7% [12.9, 21.3]","66.3% [60.8, 71.4]"
+A2 No SHAP,"34.7% [29.5, 40.2]","53.0% [47.4, 58.6]","55.0% [49.3, 60.5]","0.0% [0.0, 1.3]","55.0% [49.3, 60.5]"
+A3 Full Evidence,"2.0% [0.9, 4.3]","20.0% [15.9, 24.9]","24.0% [19.5, 29.1]","2.0% [0.9, 4.3]","22.0% [17.7, 27.0]"
+A4 Verified,"0.0% [0.0, 1.3]","0.0% [0.0, 1.3]","0.0% [0.0, 1.3]","0.0% [0.0, 1.3]","0.0% [0.0, 1.3]"
