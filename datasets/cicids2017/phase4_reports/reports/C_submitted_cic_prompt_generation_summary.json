@@ -1,0 +1,14 @@
+{
+  "configuration_id": "C_submitted_cic_prompt",
+  "expected_reports": 300,
+  "successful_reports": 300,
+  "reports_reaching_token_limit": 289,
+  "mean_input_tokens": 375.22333333333336,
+  "mean_output_tokens": 416.8933333333333,
+  "mean_generation_seconds": 15.702589777540046,
+  "decoding": {
+    "max_new_tokens": 420,
+    "repetition_penalty": 1.05,
+    "max_input_tokens": 2048
+  }
+}

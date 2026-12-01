@@ -1,0 +1,104 @@
+{
+  "events": 300,
+  "correct": 150,
+  "policy_zone_counts": {
+    "Block": 93,
+    "Alert": 90,
+    "Monitor": 83,
+    "Isolation": 34
+  },
+  "stage_counts": {
+    "Impact / Availability": 90,
+    "Exploitation": 72,
+    "Normal": 44,
+    "Reconnaissance": 34,
+    "Command and Control": 34,
+    "Credential Access": 26
+  },
+  "human_review_required": 84,
+  "prompts": {
+    "A1_unconstrained_full": {
+      "count": 300,
+      "mean": 1941.0,
+      "max": 2020
+    },
+    "A2_constrained_no_shap": {
+      "count": 300,
+      "mean": 1296.0,
+      "max": 1331
+    },
+    "A3_constrained_full": {
+      "count": 300,
+      "mean": 2605.0,
+      "max": 2702
+    },
+    "C_submitted_cic_prompt": {
+      "count": 300,
+      "mean": 1127.0,
+      "max": 1171
+    }
+  },
+  "policy": {
+    "stage_severity": {
+      "Normal": 0.0,
+      "Reconnaissance": 3.0,
+      "Credential Access": 6.0,
+      "Exploitation": 6.5,
+      "Impact / Availability": 7.0,
+      "Command and Control": 8.0,
+      "Advanced Intrusion": 8.5
+    },
+    "label_to_stage": {
+      "BENIGN": "Normal",
+      "PortScan": "Reconnaissance",
+      "FTP-Patator": "Credential Access",
+      "SSH-Patator": "Credential Access",
+      "Web Attack - Brute Force": "Exploitation",
+      "Web Attack - XSS": "Exploitation",
+      "Web Attack - Sql Injection": "Exploitation",
+      "DDoS": "Impact / Availability",
+      "DoS Hulk": "Impact / Availability",
+      "DoS GoldenEye": "Impact / Availability",
+      "DoS slowloris": "Impact / Availability",
+      "DoS Slowhttptest": "Impact / Availability",
+      "Heartbleed": "Impact / Availability",
+      "Bot": "Command and Control",
+      "Infiltration": "Advanced Intrusion"
+    },
+    "zones": [
+      {
+        "zone": "Monitor",
+        "lower": 0.0,
+        "upper": 2.0,
+        "action": "Log the event and continue monitoring."
+      },
+      {
+        "zone": "Alert",
+        "lower": 2.0,
+        "upper": 5.0,
+        "action": "Raise a SOC alert and enrich the event context."
+      },
+      {
+        "zone": "Block",
+        "lower": 5.0,
+        "upper": 7.0,
+        "action": "Block the suspected source and initiate investigation."
+      },
+      {
+        "zone": "Isolation",
+        "lower": 7.0,
+        "upper": 8.5,
+        "action": "Isolate the affected asset and escalate to incident response."
+      },
+      {
+        "zone": "Critical Escalation",
+        "lower": 8.5,
+        "upper": null,
+        "action": "Initiate immediate containment and critical incident escalation."
+      }
+    ],
+    "asset_criticality": 1.0,
+    "review_threshold": 0.7,
+    "confidence": "calibrated (Phase 3 per-predicted-class top-label isotonic, out of fold)"
+  }
+}

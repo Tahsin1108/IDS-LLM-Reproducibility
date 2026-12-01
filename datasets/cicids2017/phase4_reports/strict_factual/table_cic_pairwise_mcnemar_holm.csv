@@ -1,0 +1,17 @@
+Family,Comparison,Only first passes,Only second passes,Exact McNemar p,Holm-adjusted p,Significant (0.05)
+A0-A4,A0 Template vs A1 Unconstrained,220,0,1.19e-66,9.50e-66,True
+A0-A4,A0 Template vs A2 No SHAP,244,0,7.07e-74,7.07e-73,True
+A0-A4,A0 Template vs A3 Full Evidence,64,0,1.08e-19,4.34e-19,True
+A0-A4,A0 Template vs A4 Verified,0,0,1.00e+00,1.00e+00,False
+A0-A4,A1 Unconstrained vs A2 No SHAP,78,54,4.49e-02,8.98e-02,False
+A0-A4,A1 Unconstrained vs A3 Full Evidence,30,186,1.11e-28,5.56e-28,True
+A0-A4,A1 Unconstrained vs A4 Verified,0,220,1.19e-66,9.50e-66,True
+A0-A4,A2 No SHAP vs A3 Full Evidence,5,185,2.56e-48,1.54e-47,True
+A0-A4,A2 No SHAP vs A4 Verified,0,244,7.07e-74,7.07e-73,True
+A0-A4,A3 Full Evidence vs A4 Verified,0,64,1.08e-19,4.34e-19,True
+"A1, A2, A3, C (language-model runs)",A1 Unconstrained vs A2 No SHAP,78,54,4.49e-02,4.49e-02,True
+"A1, A2, A3, C (language-model runs)",A1 Unconstrained vs A3 Full Evidence,30,186,1.11e-28,5.15e-28,True
+"A1, A2, A3, C (language-model runs)",A1 Unconstrained vs C Submitted CIC prompt,20,136,2.15e-22,6.44e-22,True
+"A1, A2, A3, C (language-model runs)",A2 No SHAP vs A3 Full Evidence,5,185,2.56e-48,1.54e-47,True
+"A1, A2, A3, C (language-model runs)",A2 No SHAP vs C Submitted CIC prompt,19,159,1.03e-28,5.15e-28,True
+"A1, A2, A3, C (language-model runs)",A3 Full Evidence vs C Submitted CIC prompt,76,36,1.98e-04,3.96e-04,True

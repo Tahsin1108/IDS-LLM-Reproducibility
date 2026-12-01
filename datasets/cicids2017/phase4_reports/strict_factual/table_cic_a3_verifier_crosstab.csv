@@ -1,0 +1,4 @@
+strict_extended_pass,Verifier accepted A3,Verifier rejected A3 (fallback),Total
+A3 fails strict extended check,4,89,93
+A3 passes strict extended check,5,202,207
+Total,9,291,300

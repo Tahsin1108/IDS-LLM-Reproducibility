@@ -1,0 +1,6 @@
+,reports,ends mid-sentence,contains final heading 'Limitations',mean words,reached 420-token limit,contains final heading 'Analyst Verification'
+A1_unconstrained_full (new set),300,0.0%,100.0%,204.3,0.0%,
+A2_constrained_no_shap (new set),300,0.0%,100.0%,106.8,0.0%,
+A3_constrained_full (new set),300,3.0%,97.3%,156.1,4.0%,
+C_submitted_cic_prompt (new set),300,88.7%,,275.5,96.3%,13.7%
+Submitted CIC evaluation (300 correct events),300,82.3%,,269.1,,26.7%

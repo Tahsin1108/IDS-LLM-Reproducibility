@@ -1,0 +1,14 @@
+{
+  "configuration_id": "A2_constrained_no_shap",
+  "expected_reports": 300,
+  "successful_reports": 300,
+  "reports_reaching_token_limit": 0,
+  "mean_input_tokens": 337.77,
+  "mean_output_tokens": 150.18333333333334,
+  "mean_generation_seconds": 5.600879431846637,
+  "decoding": {
+    "max_new_tokens": 420,
+    "repetition_penalty": 1.0,
+    "max_input_tokens": 4096
+  }
+}

@@ -1,0 +1,5 @@
+configuration_id,expected_reports,successful_reports,reports_reaching_token_limit,mean_input_tokens,mean_output_tokens,mean_generation_seconds,decoding
+A3_constrained_full,300,300,12,769.5766666666667,296.31333333333333,11.515563346643342,"{'max_new_tokens': 420, 'repetition_penalty': 1.0, 'max_input_tokens': 4096}"
+A2_constrained_no_shap,300,300,0,337.77,150.18333333333334,5.600879431846637,"{'max_new_tokens': 420, 'repetition_penalty': 1.0, 'max_input_tokens': 4096}"
+A1_unconstrained_full,300,300,0,613.11,301.2,11.346288108969997,"{'max_new_tokens': 420, 'repetition_penalty': 1.0, 'max_input_tokens': 4096}"
+C_submitted_cic_prompt,300,300,289,375.22333333333336,416.8933333333333,15.702589777540046,"{'max_new_tokens': 420, 'repetition_penalty': 1.05, 'max_input_tokens': 2048}"

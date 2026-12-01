@@ -1,0 +1,14 @@
+{
+  "configuration_id": "A3_constrained_full",
+  "expected_reports": 300,
+  "successful_reports": 300,
+  "reports_reaching_token_limit": 12,
+  "mean_input_tokens": 769.5766666666667,
+  "mean_output_tokens": 296.31333333333333,
+  "mean_generation_seconds": 11.515563346643342,
+  "decoding": {
+    "max_new_tokens": 420,
+    "repetition_penalty": 1.0,
+    "max_input_tokens": 4096
+  }
+}

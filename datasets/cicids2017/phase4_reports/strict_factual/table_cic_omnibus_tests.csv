@@ -1,0 +1,3 @@
+Family,Metric,Cochran's Q,df,p
+A0-A4,All five R2 checks pass,706.09,4,1.68e-151
+"A1, A2, A3, C (language-model runs)",All five R2 checks pass,280.39,3,1.74e-60

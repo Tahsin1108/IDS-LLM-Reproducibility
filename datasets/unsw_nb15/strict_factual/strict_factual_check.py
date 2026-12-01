@@ -1,6 +1,10 @@
 """
 Strict factual-consistency checker for evidence-grounded IDS incident reports.
 
+Version 1.1 (revision, Phase 4): also reads "Required: No" as a no-review
+statement and numbers in scientific notation (3.38e-05). Re-running v1.1 on
+the UNSW-NB15 A0-A4 reports gives results identical to v1.0.
+
 Answers Reviewer 2 (minor revision, point 1): applies the stricter
 factual-consistency checks (correct label, stage, action, risk score,
 in-evidence features) to the UNSW-NB15 A0-A4 ablation, in addition to the
@@ -221,6 +225,12 @@ def number_matches(token, pct, target):
     """True if a number written in the report agrees with `target` to the
     precision it was written at (rounding or truncation)."""
     value = float(token)
+    if "e" in token.lower():  # scientific notation, e.g. 3.38e-05
+        mant, exp = token.lower().split("e")
+        dec = len(mant.split(".")[1]) if "." in mant else 0
+        if pct:
+            value /= 100.0
+        return abs(value - target) < 10 ** (int(exp) - dec) + 1e-12
     decimals = len(token.split(".")[1]) if "." in token else 0
     if pct:
         value /= 100.0
@@ -230,7 +240,7 @@ def number_matches(token, pct, target):
     return abs(value - target) < 10 ** (-decimals) + 1e-9
 
 
-NUM = r"(-?\d+(?:\.\d+)?)\s*(%)?"
+NUM = r"(-?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?)\s*(%)?"
 
 
 GAP_STOPWORDS = re.compile(r"criticality|severity|threshold|confidence|uncertainty|zone|stage|version|\bout of\b|\bbelow\b|\babove\b|\bfixed\b|\bexceed", re.I)
@@ -378,7 +388,7 @@ def check_report(text, bundle, config_id):
     # 7. Human review decision -----------------------------------------------------
     hr_text = secs.get("Human Review") or " ".join(s for s in sents if re.search(r"review|referr", s, re.I))
     says_required = bool(re.search(r"\brequired\b|\brequires\b|\breferr|\bbelow\b.*threshold|\bmanual review\b|\bshould be reviewed\b|\bneeds?\b.*review|\bescalat", hr_text, re.I))
-    says_not_required = bool(re.search(r"\bno\b[^.]{0,40}(?:referral|review)|\bnot\b[^.]{0,20}(?:required|necessary|needed|mandatory)|\bno mandatory\b|\bnot subject\b", hr_text, re.I))
+    says_not_required = bool(re.search(r"\bno\b[^.]{0,40}(?:referral|review)|\bnot\b[^.]{0,20}(?:required|necessary|needed|mandatory)|\bno mandatory\b|\bnot subject\b|\brequired\W{0,6}no\b", hr_text, re.I))
     if hr["required"]:
         r["review_correct"] = says_required and not says_not_required
     else:

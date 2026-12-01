@@ -1,0 +1,14 @@
+,A0 Template,A1 Unconstrained,A2 No SHAP,A3 Full Evidence,A4 Verified,C Submitted CIC prompt
+confidence contradicted,0,7,0,0,0,1
+direction flipped,0,7,0,8,0,0
+features not in evidence,0,0,0,0,0,8
+human review misstated,0,0,0,3,0,0
+label conflict,0,0,0,0,0,3
+overclaim,0,4,0,0,0,1
+refers to unobserved,0,0,0,0,0,111
+risk contradicted,0,0,5,0,0,1
+risk wording contradicts zone,0,5,2,1,0,0
+unsupported remediation,0,1,0,0,0,31
+stage not stated,0,220,244,63,0,63
+label not stated,0,0,0,0,0,7
+risk score not stated,0,0,5,3,0,24

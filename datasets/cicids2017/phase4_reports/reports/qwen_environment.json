@@ -1,0 +1,35 @@
+{
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "model_commit_hash": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "torch_version": "2.14.1+cu130",
+  "transformers_version": "4.57.6",
+  "accelerate_version": "1.12.0",
+  "python_version": "3.13.16",
+  "gpu": "Tesla T4",
+  "model_dtype": "float16",
+  "random_seed": 42,
+  "model_load_seconds": 69.35405746400002,
+  "decoding": {
+    "A1_unconstrained_full": {
+      "max_new_tokens": 420,
+      "repetition_penalty": 1.0,
+      "max_input_tokens": 4096
+    },
+    "A2_constrained_no_shap": {
+      "max_new_tokens": 420,
+      "repetition_penalty": 1.0,
+      "max_input_tokens": 4096
+    },
+    "A3_constrained_full": {
+      "max_new_tokens": 420,
+      "repetition_penalty": 1.0,
+      "max_input_tokens": 4096
+    },
+    "C_submitted_cic_prompt": {
+      "max_new_tokens": 420,
+      "repetition_penalty": 1.05,
+      "max_input_tokens": 2048
+    }
+  }
+}

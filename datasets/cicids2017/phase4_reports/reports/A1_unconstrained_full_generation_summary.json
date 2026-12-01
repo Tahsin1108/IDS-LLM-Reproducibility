@@ -1,0 +1,14 @@
+{
+  "configuration_id": "A1_unconstrained_full",
+  "expected_reports": 300,
+  "successful_reports": 300,
+  "reports_reaching_token_limit": 0,
+  "mean_input_tokens": 613.11,
+  "mean_output_tokens": 301.2,
+  "mean_generation_seconds": 11.346288108969997,
+  "decoding": {
+    "max_new_tokens": 420,
+    "repetition_penalty": 1.0,
+    "max_input_tokens": 4096
+  }
+}
