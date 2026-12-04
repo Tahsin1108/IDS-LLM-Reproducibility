@@ -1,0 +1,4 @@
+Judge,Items,Exact agreement,Cohen's kappa (3 classes),"Kappa, supported vs not",Precision entailment,Recall entailment,Precision contradiction,Recall contradiction
+ens,100,70.0%,0.549,0.516,94.1%,58.2%,42.4%,93.3%
+deberta,100,68.0%,0.506,0.51,87.5%,63.6%,43.8%,93.3%
+roberta,100,70.0%,0.529,0.489,85.4%,63.6%,34.6%,60.0%

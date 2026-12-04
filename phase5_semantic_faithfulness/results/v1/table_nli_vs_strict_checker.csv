@@ -1,0 +1,8 @@
+Dataset,Configuration,"Strict pass, NLI clean","Strict pass, NLI contradiction","Strict fail, NLI clean","Strict fail, NLI contradiction",Supported share | strict pass,Supported share | strict fail
+CIC-IDS2017,A1 Unconstrained,47,33,173,47,90.3%,87.0%
+CIC-IDS2017,A2 No SHAP,40,16,164,80,80.8%,89.3%
+CIC-IDS2017,A3 Full Evidence,50,186,25,39,88.8%,89.1%
+CIC-IDS2017,C Submitted CIC prompt,155,41,95,9,57.0%,52.0%
+UNSW-NB15,A1 Unconstrained,49,8,195,48,89.6%,89.0%
+UNSW-NB15,A2 No SHAP,107,34,118,41,89.5%,89.4%
+UNSW-NB15,A3 Full Evidence,141,99,45,15,94.3%,95.8%

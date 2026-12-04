@@ -1,0 +1,9 @@
+Items,Judge,Cohen's kappa (3 classes) [95% CI],Exact agreement
+all 100 items,ens,"0.549 [0.416, 0.673]",70.0%
+all 100 items,deberta,"0.506 [0.368, 0.635]",68.0%
+all 100 items,roberta,"0.529 [0.396, 0.661]",70.0%
+all 100 items,sensitivity (post hoc): contradiction only if both models agree,"0.515 [0.382, 0.644]",69.0%
+without item 2,ens,"0.544 [0.404, 0.666]",69.7%
+without item 2,deberta,"0.500 [0.361, 0.626]",67.7%
+without item 2,roberta,"0.523 [0.384, 0.658]",69.7%
+without item 2,sensitivity (post hoc): contradiction only if both models agree,"0.511 [0.376, 0.639]",68.7%

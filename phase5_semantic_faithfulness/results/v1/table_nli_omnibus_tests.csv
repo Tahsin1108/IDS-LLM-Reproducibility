@@ -1,0 +1,3 @@
+Dataset,Metric,Configurations,Reports,Cochran's Q,df,p
+UNSW-NB15,report has no contradicted claim,"A1, A2, A3",300,32.18,2,1.03e-07
+CIC-IDS2017,report has no contradicted claim,"A1, A2, A3, C",300,266.03,3,2.23e-57

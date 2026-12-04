@@ -1,0 +1,4 @@
+,ensemble: entailment,ensemble: neutral,ensemble: contradiction
+human: entailment,32,9,14
+human: neutral,1,24,5
+human: contradiction,1,0,14

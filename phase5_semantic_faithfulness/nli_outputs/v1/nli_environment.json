@@ -1,0 +1,32 @@
+{
+ "payload_sha256": "be9e49bda1bce8b3abe94442a25e7c9b4cad39858747a731a20b0c4d5e192211",
+ "n_pairs": 39664,
+ "batch_size": 32,
+ "max_length": 512,
+ "torch": "2.14.1+cu130",
+ "mock": false,
+ "gpu": "Tesla T4",
+ "models": {
+  "deberta": {
+   "name": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+   "commit": null,
+   "id2label": {
+    "0": "entailment",
+    "1": "neutral",
+    "2": "contradiction"
+   },
+   "seconds": 1231.4
+  },
+  "roberta": {
+   "name": "roberta-large-mnli",
+   "commit": null,
+   "id2label": {
+    "0": "CONTRADICTION",
+    "1": "NEUTRAL",
+    "2": "ENTAILMENT"
+   },
+   "seconds": 600.4
+  }
+ },
+ "transformers": "5.22.1"
+}

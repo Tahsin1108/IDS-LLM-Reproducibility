@@ -1,0 +1,10 @@
+Dataset,Comparison,Only first clean,Only second clean,Exact McNemar p,Holm-adjusted p
+UNSW-NB15,A1 Unconstrained vs A2 No SHAP,27,25,8.90e-01,8.90e-01
+UNSW-NB15,A1 Unconstrained vs A3 Full Evidence,14,24,1.43e-01,3.11e-01
+UNSW-NB15,A2 No SHAP vs A3 Full Evidence,17,29,1.04e-01,3.11e-01
+CIC-IDS2017,A1 Unconstrained vs A2 No SHAP,86,18,8.22e-12,4.93e-11
+CIC-IDS2017,A1 Unconstrained vs A3 Full Evidence,34,15,9.40e-03,2.38e-02
+CIC-IDS2017,A1 Unconstrained vs C Submitted CIC prompt,33,14,7.94e-03,2.38e-02
+CIC-IDS2017,A2 No SHAP vs A3 Full Evidence,28,77,1.85e-06,7.41e-06
+CIC-IDS2017,A2 No SHAP vs C Submitted CIC prompt,26,75,1.12e-06,5.58e-06
+CIC-IDS2017,A3 Full Evidence vs C Submitted CIC prompt,35,35,1.00e+00,1.00e+00

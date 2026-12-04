@@ -1,0 +1,8 @@
+Dataset,Configuration,"Supported share, correct","Supported share, misclassified",Mann-Whitney p,"No contradiction, correct","No contradiction, misclassified",Fisher p
+UNSW-NB15,A1 Unconstrained,89.7%,88.5%,0.1137,"84.7% [78.0, 89.6]","78.0% [70.7, 83.9]",0.182
+UNSW-NB15,A2 No SHAP,91.9%,87.1%,0.0,"78.7% [71.4, 84.5]","71.3% [63.6, 78.0]",0.1822
+UNSW-NB15,A3 Full Evidence,93.3%,95.8%,0.0031,"54.7% [46.7, 62.4]","69.3% [61.5, 76.2]",0.0123
+CIC-IDS2017,A1 Unconstrained,87.3%,88.4%,0.604,"78.7% [71.4, 84.5]","68.0% [60.2, 74.9]",0.0498
+CIC-IDS2017,A2 No SHAP,86.4%,89.1%,0.0413,"61.3% [53.3, 68.8]","74.7% [67.2, 81.0]",0.0185
+CIC-IDS2017,A3 Full Evidence,89.4%,88.3%,0.182,"27.3% [20.8, 35.0]","22.7% [16.7, 30.0]",0.4238
+CIC-IDS2017,C Submitted CIC prompt,53.8%,56.7%,0.1218,"91.3% [85.7, 94.9]","75.3% [67.9, 81.5]",0.0003

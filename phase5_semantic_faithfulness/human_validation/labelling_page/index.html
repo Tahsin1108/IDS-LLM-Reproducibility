@@ -1,0 +1,288 @@
+<title>Claim Faithfulness Labelling</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one claim at a time — evidence on the left, claim and decision on the right; a 100-cell progress strip on top. */
+:root {
+  --bg: #f6f7f8; --surface: #ffffff; --fg: #1d2329; --muted: #5d6873; --line: #dde2e7; --accent: #1f6f8b;
+  --sup: #2f7d4f; --sup-bg: #e5f3ea; --uns: #a5690b; --uns-bg: #fbf0dc; --con: #b23a3a; --con-bg: #f8e3e3;
+  --empty: #e3e7eb; --focus: #1f6f8b;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #14181c; --surface: #1c2227; --fg: #e4e8ec; --muted: #9aa5af; --line: #2e363d; --accent: #6db3cc;
+  --sup: #6cc493; --sup-bg: #1d3327; --uns: #e0ac55; --uns-bg: #3a2e17; --con: #ec8585; --con-bg: #3d2222;
+  --empty: #2c343b; --focus: #6db3cc; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #14181c; --surface: #1c2227; --fg: #e4e8ec; --muted: #9aa5af; --line: #2e363d; --accent: #6db3cc;
+  --sup: #6cc493; --sup-bg: #1d3327; --uns: #e0ac55; --uns-bg: #3a2e17; --con: #ec8585; --con-bg: #3d2222;
+  --empty: #2c343b; --focus: #6db3cc; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--sans); }
+.wrap { max-width: 1180px; margin: 0 auto; padding-block: 20px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 18px; }
+header { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; justify-content: space-between; }
+h1 { font-size: 1.35rem; font-weight: 600; margin: 0; text-wrap: balance; }
+.sub { color: var(--muted); margin: 2px 0 0; font-size: .92rem; }
+.count { font-variant-numeric: tabular-nums; font-weight: 500; }
+.banner { padding: 10px 14px; border-radius: 6px; background: var(--uns-bg); color: var(--fg); border: 1px solid var(--uns); }
+.strip { display: grid; grid-template-columns: repeat(25, minmax(0, 1fr)); gap: 3px; }
+.cell { height: 14px; border-radius: 2px; background: var(--empty); border: 0; padding: 0; cursor: pointer; }
+.cell.s { background: var(--sup); } .cell.n { background: var(--uns); } .cell.c { background: var(--con); }
+.cell.cur { outline: 2px solid var(--fg); outline-offset: 1px; }
+.cell:focus-visible, button:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+details { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; }
+summary { cursor: pointer; font-weight: 500; }
+details ul { margin: 8px 0 2px; padding-left: 20px; display: grid; gap: 4px; }
+.main { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+@media (max-width: 820px) { .main { grid-template-columns: minmax(0, 1fr); } .strip { grid-template-columns: repeat(20, minmax(0, 1fr)); } }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; min-width: 0; }
+.label { font-size: .74rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 600; margin: 0 0 10px; }
+.evidence { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.evidence li { overflow-wrap: anywhere; }
+.evidence li.feat { font-family: var(--mono); font-size: .86rem; background: var(--bg); padding: 6px 8px; border-radius: 4px; }
+.claim { font-size: 1.12rem; line-height: 1.5; margin: 0 0 16px; overflow-wrap: anywhere; }
+.choices { display: grid; gap: 8px; }
+.choice { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; font: inherit; color: var(--fg);
+  background: var(--surface); border: 1.5px solid var(--line); border-radius: 7px; padding: 10px 12px; cursor: pointer; }
+.choice:hover { border-color: var(--muted); }
+.choice kbd { font-family: var(--mono); font-size: .8rem; border: 1px solid var(--line); border-radius: 4px; padding: 1px 6px; color: var(--muted); }
+.choice .t { font-weight: 600; } .choice .d { display: block; color: var(--muted); font-size: .86rem; }
+.choice[data-v="supported"].on { border-color: var(--sup); background: var(--sup-bg); }
+.choice[data-v="not supported"].on { border-color: var(--uns); background: var(--uns-bg); }
+.choice[data-v="contradicted"].on { border-color: var(--con); background: var(--con-bg); }
+textarea { width: 100%; min-height: 64px; font: inherit; font-size: .92rem; color: var(--fg); background: var(--bg);
+  border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; resize: vertical; margin-top: 14px; }
+.nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; margin-top: 14px; }
+.nav .btns { display: flex; gap: 8px; }
+.btn { font: inherit; font-size: .9rem; padding: 7px 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); cursor: pointer; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.btn:disabled { opacity: .45; cursor: default; }
+.status { color: var(--muted); font-size: .86rem; min-height: 1.3em; }
+.status.err { color: var(--con); }
+.foot { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; color: var(--muted); font-size: .86rem; }
+.done { padding: 12px 14px; border-radius: 8px; background: var(--sup-bg); border: 1px solid var(--sup); }
+@media (prefers-reduced-motion: no-preference) { .choice, .cell { transition: background-color .12s, border-color .12s; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Claim Faithfulness Labelling</h1>
+      <p class="sub">Phase 5 human validation: 100 claims from the generated SOC reports, shown in random order.</p>
+    </div>
+    <div class="count" id="count">Loading claims…</div>
+  </header>
+
+  <div class="banner" id="banner" hidden></div>
+
+  <div class="strip" id="strip" aria-label="All 100 claims; coloured cells are labelled"></div>
+
+  <details id="guide" open>
+    <summary>How to label</summary>
+    <ul>
+      <li>Judge the claim <strong>only against the evidence shown</strong>, not against what you know about networks or attacks.</li>
+      <li><strong>Supported</strong>: everything the claim says is stated in the evidence or follows directly from it. A number rounded correctly (0.972 for 0.9723…) still counts as supported.</li>
+      <li><strong>Not supported</strong>: nothing in it conflicts with the evidence, but part of it is not there (an explanation of a feature, “moderate risk”, an extra remediation step, a reason that was not given).</li>
+      <li><strong>Contradicted</strong>: any part conflicts with the evidence (wrong value, label, stage, zone, SHAP direction, review decision, or calling the label ground truth).</li>
+      <li>If a claim has both an unsupported part and a contradicted part, choose <strong>Contradicted</strong>.</li>
+      <li>Keys: <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> to label, <kbd>←</kbd> <kbd>→</kbd> to move. Each label saves as soon as you choose it.</li>
+    </ul>
+  </details>
+
+  <div class="main">
+    <section class="panel" aria-labelledby="ev-h">
+      <p class="label" id="ev-h">Evidence given to the language model</p>
+      <ul class="evidence" id="evidence"></ul>
+    </section>
+    <section class="panel" aria-labelledby="cl-h">
+      <p class="label" id="cl-h">Claim <span id="itemno"></span></p>
+      <p class="claim" id="claim">Loading…</p>
+      <div class="choices" role="group" aria-label="Your judgement">
+        <button class="choice" data-v="supported" id="c1"><kbd>1</kbd><span><span class="t">Supported</span><span class="d">Stated in or directly follows from the evidence</span></span></button>
+        <button class="choice" data-v="not supported" id="c2"><kbd>2</kbd><span><span class="t">Not supported</span><span class="d">No conflict, but adds something the evidence does not give</span></span></button>
+        <button class="choice" data-v="contradicted" id="c3"><kbd>3</kbd><span><span class="t">Contradicted</span><span class="d">Conflicts with the evidence</span></span></button>
+      </div>
+      <label for="note" class="label" style="display:block;margin:14px 0 0">Note (optional)</label>
+      <textarea id="note" placeholder="Anything unclear about this one?"></textarea>
+      <div class="nav">
+        <span class="status" id="status" aria-live="polite"></span>
+        <div class="btns">
+          <button class="btn" id="prev">← Previous</button>
+          <button class="btn" id="nextUn">Next unlabelled</button>
+          <button class="btn primary" id="next">Next →</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="done" id="done" hidden>All 100 claims are labelled. Tell Claude in the chat and the agreement scores will be computed.</div>
+
+  <div class="foot">
+    <span id="saved-note">Labels are saved to this page for you and Claude to read.</span>
+    <button class="btn" id="dl" hidden>Download labels (CSV)</button>
+  </div>
+</div>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const KEYS = { "1": "supported", "2": "not supported", "3": "contradicted" };
+  const CLS = { "supported": "s", "not supported": "n", "contradicted": "c" };
+  let items = [], idx = 0, labels = {}, db = null, col = null, canSave = false;
+  const writing = {};            // one write at a time per document
+
+  const pad = (n) => String(n).padStart(3, "0");
+  const docId = (item) => "item-" + pad(item);
+
+  function setStatus(text, err) { const s = $("status"); s.textContent = text || ""; s.className = "status" + (err ? " err" : ""); }
+
+  function renderStrip() {
+    const strip = $("strip");
+    if (!strip.children.length) {
+      items.forEach((it, i) => {
+        const b = document.createElement("button");
+        b.className = "cell"; b.type = "button"; b.setAttribute("aria-label", "Claim " + it.item);
+        b.addEventListener("click", () => { saveNote(); show(i); });
+        strip.appendChild(b);
+      });
+    }
+    [...strip.children].forEach((b, i) => {
+      const l = labels[items[i].item];
+      b.className = "cell" + (l && l.label ? " " + CLS[l.label] : "") + (i === idx ? " cur" : "");
+      b.title = "Claim " + items[i].item + (l && l.label ? ": " + l.label : "");
+    });
+    const n = items.filter((it) => labels[it.item] && labels[it.item].label).length;
+    $("count").textContent = n + " / " + items.length + " labelled";
+    $("done").hidden = n !== items.length || !items.length;
+  }
+
+  function show(i) {
+    idx = Math.max(0, Math.min(items.length - 1, i));
+    const it = items[idx];
+    $("itemno").textContent = it.item + " of " + items.length;
+    $("claim").textContent = it.claim;
+    const ev = $("evidence"); ev.textContent = "";
+    it.evidence.forEach((s) => {
+      const li = document.createElement("li");
+      li.textContent = s;
+      if (/^Feature \d:/.test(s)) li.className = "feat";
+      ev.appendChild(li);
+    });
+    const cur = labels[it.item] || {};
+    document.querySelectorAll(".choice").forEach((b) => b.classList.toggle("on", b.dataset.v === cur.label));
+    $("note").value = cur.note || "";
+    $("prev").disabled = idx === 0; $("next").disabled = idx === items.length - 1;
+    setStatus(cur.label ? "Saved" : "");
+    renderStrip();
+  }
+
+  async function write(item, body) {
+    if (!canSave) { setStatus("Saving isn't available in this view.", true); return false; }
+    const id = docId(item);
+    const prev = writing[id] || Promise.resolve();
+    const run = prev.then(async () => {
+      for (let attempt = 0; attempt < 2; attempt++) {
+        try { await col.doc(id).set(body); return true; }
+        catch (e) {
+          if (e && e.code === "unavailable" && attempt === 0) { await new Promise((r) => setTimeout(r, 400 + Math.random() * 600)); continue; }
+          setStatus("Not saved: " + ((e && e.message) || "unknown error"), true); return false;
+        }
+      }
+    });
+    writing[id] = run.catch(() => false);
+    return run;
+  }
+
+  async function choose(value) {
+    const it = items[idx];
+    const note = $("note").value.trim();
+    const before = labels[it.item];
+    labels[it.item] = { label: value, note };
+    document.querySelectorAll(".choice").forEach((b) => b.classList.toggle("on", b.dataset.v === value));
+    renderStrip(); setStatus("Saving…");
+    const ok = await write(it.item, { item: it.item, label: value, note, labelled_at: new Date().toISOString() });
+    if (ok) { setStatus("Saved"); if (!before || !before.label) setTimeout(() => { if (items[idx] === it && idx < items.length - 1) show(idx + 1); }, 250); }
+    else { labels[it.item] = before; show(idx); }
+  }
+
+  function saveNote() {
+    const it = items[idx]; if (!it) return;
+    const cur = labels[it.item]; const note = $("note").value.trim();
+    if (!cur || !cur.label || (cur.note || "") === note) return;
+    labels[it.item] = { label: cur.label, note };
+    write(it.item, { item: it.item, label: cur.label, note, labelled_at: new Date().toISOString() });
+  }
+
+  function nextUnlabelled() {
+    for (let k = 1; k <= items.length; k++) {
+      const j = (idx + k) % items.length;
+      if (!(labels[items[j].item] && labels[items[j].item].label)) { saveNote(); show(j); return; }
+    }
+  }
+
+  document.querySelectorAll(".choice").forEach((b) => b.addEventListener("click", () => choose(b.dataset.v)));
+  $("prev").addEventListener("click", () => { saveNote(); show(idx - 1); });
+  $("next").addEventListener("click", () => { saveNote(); show(idx + 1); });
+  $("nextUn").addEventListener("click", nextUnlabelled);
+  $("note").addEventListener("blur", saveNote);
+  document.addEventListener("keydown", (e) => {
+    if (e.target && (e.target.tagName === "TEXTAREA" || e.target.tagName === "INPUT")) return;
+    if (e.metaKey || e.ctrlKey || e.altKey || !items.length) return;
+    if (KEYS[e.key]) { e.preventDefault(); choose(KEYS[e.key]); }
+    else if (e.key === "ArrowRight") { saveNote(); show(idx + 1); }
+    else if (e.key === "ArrowLeft") { saveNote(); show(idx - 1); }
+  });
+
+  function csv() {
+    const esc = (v) => '"' + String(v == null ? "" : v).replace(/"/g, '""') + '"';
+    const rows = [["item", "human_label", "note", "labelled_at"]];
+    items.forEach((it) => { const l = labels[it.item] || {}; rows.push([it.item, l.label || "", l.note || "", l.labelled_at || ""]); });
+    return rows.map((r) => r.map(esc).join(",")).join("\n") + "\n";
+  }
+
+  async function start() {
+    try {
+      const r = await fetch("items.json");
+      items = await r.json();
+    } catch (e) {
+      $("count").textContent = ""; $("claim").textContent = "The claims could not be loaded. Reload the page to try again."; return;
+    }
+    show(0);
+    const claudeApi = window.claude;
+    db = claudeApi && claudeApi.use ? await claudeApi.use("db") : null;
+    if (!db) {
+      const b = $("banner"); b.hidden = false;
+      b.textContent = "Labels can't be saved in this view. Open this page on claude.ai while signed in to label.";
+      $("saved-note").hidden = true;
+    } else {
+      col = db.collection("labels"); canSave = true;
+      const timer = setTimeout(() => setStatus("Still loading saved labels…"), 10000);
+      col.onSnapshot((snap) => {
+        clearTimeout(timer);
+        const fresh = {};
+        snap.docs.forEach((d) => { const v = d.data(); if (v && typeof v.item === "number") fresh[v.item] = { label: v.label, note: v.note || "", labelled_at: v.labelled_at }; });
+        // keep this view's own unconfirmed choices
+        Object.keys(labels).forEach((k) => { if (!fresh[k]) fresh[k] = labels[k]; });
+        labels = fresh;
+        const it = items[idx]; const cur = labels[it.item] || {};
+        document.querySelectorAll(".choice").forEach((b) => b.classList.toggle("on", b.dataset.v === cur.label));
+        if (document.activeElement !== $("note")) $("note").value = cur.note || "";
+        renderStrip();
+      }, (e) => { clearTimeout(timer); setStatus("Saved labels could not be loaded: " + ((e && e.message) || e.code), true); });
+    }
+    const downloads = claudeApi && claudeApi.use ? await claudeApi.use("downloads") : null;
+    if (downloads) {
+      const btn = $("dl"); btn.hidden = false;
+      btn.addEventListener("click", async () => {
+        try { await downloads.save({ filename: "phase5_human_labels.csv", data: csv() }); }
+        catch (e) { if (!e || e.code !== "cancelled") setStatus("Download did not complete.", true); }
+      });
+    }
+  }
+  start();
+})();
+</script>
