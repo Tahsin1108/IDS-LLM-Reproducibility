@@ -1,0 +1,19 @@
+Dataset,Confidence,Perturbation,Draws,Median share of attack predictions changing zone,95% range,Max
+UNSW-NB15 official,calibrated,Severities each +/-1 (uniform),1000,0.016041081225746018,0.004-0.392,0.4008263080422856
+UNSW-NB15 official,calibrated,Thresholds each +/-0.5 (uniform),1000,0.016534524287434765,0.002-0.073,0.18876287970025424
+UNSW-NB15 official,calibrated,Both together,1000,0.03482537133681253,0.007-0.650,0.693964940452295
+UNSW-NB15 official,raw,Severities each +/-1 (uniform),1000,0.08224608590927338,0.024-0.420,0.4719155626923592
+UNSW-NB15 official,raw,Thresholds each +/-0.5 (uniform),1000,0.06713334671484009,0.015-0.123,0.1409072661581694
+UNSW-NB15 official,raw,Both together,1000,0.11400207413354743,0.036-0.480,0.5742840893884651
+UNSW-NB15 conservative,calibrated,Severities each +/-1 (uniform),1000,0.03256532565325653,0.010-0.210,0.22047220472204723
+UNSW-NB15 conservative,calibrated,Thresholds each +/-0.5 (uniform),1000,0.03364533645336454,0.004-0.116,0.15105151051510515
+UNSW-NB15 conservative,calibrated,Both together,1000,0.06375063750637505,0.013-0.334,0.6460864608646086
+UNSW-NB15 conservative,raw,Severities each +/-1 (uniform),1000,0.11377613776137761,0.027-0.300,0.35499354993549936
+UNSW-NB15 conservative,raw,Thresholds each +/-0.5 (uniform),1000,0.08334083340833409,0.020-0.160,0.1925719257192572
+UNSW-NB15 conservative,raw,Both together,1000,0.13875138751387514,0.039-0.372,0.4592145921459215
+CIC-IDS2017 Protocol B,calibrated,Severities each +/-1 (uniform),1000,0.39237037037037037,0.229-0.401,0.5474074074074075
+CIC-IDS2017 Protocol B,calibrated,Thresholds each +/-0.5 (uniform),1000,0.3920740740740741,0.226-0.399,0.40014814814814814
+CIC-IDS2017 Protocol B,calibrated,Both together,1000,0.3931111111111111,0.230-0.714,0.731925925925926
+CIC-IDS2017 Protocol B,raw,Severities each +/-1 (uniform),1000,0.5560370370370371,0.056-0.568,0.6064444444444445
+CIC-IDS2017 Protocol B,raw,Thresholds each +/-0.5 (uniform),1000,0.5546666666666666,0.039-0.562,0.5628148148148148
+CIC-IDS2017 Protocol B,raw,Both together,1000,0.5557037037037037,0.046-0.876,0.8988888888888888

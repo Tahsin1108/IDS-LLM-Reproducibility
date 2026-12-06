@@ -1,0 +1,5 @@
+Rater,Spearman rho vs study,p,Kendall tau,Mean difference (rater - study)
+Rater A,0.638,0.173,0.552,0.83
+Rater B,0.899,0.015,0.828,1.08
+Raters mean,0.829,0.042,0.733,0.96
+Rater A vs Rater B,0.882,0.02,0.786,

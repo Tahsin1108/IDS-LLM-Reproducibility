@@ -1,0 +1,24 @@
+Dataset,Class,Study stage,ATT&CK-implied stage,ATT&CK verdict,Rater A,Rater A also plausible,Rater A certainty,Rater B,Rater B also plausible,Rater B certainty
+UNSW-NB15,Analysis,Reconnaissance,Reconnaissance,consistent,Reconnaissance,,Sure,None of these fits,Reconnaissance,Fairly sure
+UNSW-NB15,Backdoor,Command and Control,Command and Control,consistent,Exploitation,Advanced Intrusion,Fairly sure,Command and Control,Advanced Intrusion,Sure
+UNSW-NB15,DoS,Impact / Availability,Impact / Availability,consistent,Impact / Availability,,Sure,Impact / Availability,,Sure
+UNSW-NB15,Exploits,Exploitation,Exploitation,consistent,Exploitation,,Sure,Exploitation,,Sure
+UNSW-NB15,Fuzzers,Exploitation,,no direct technique; nearest techniques do not support the study stage,Impact / Availability,,Sure,Impact / Availability,,Fairly sure
+UNSW-NB15,Generic,Exploitation,,no ATT&CK technique,Exploitation,Credential Access,Fairly sure,None of these fits,Exploitation,Fairly sure
+UNSW-NB15,Reconnaissance,Reconnaissance,Reconnaissance,consistent,Reconnaissance,,Sure,Reconnaissance,,Sure
+UNSW-NB15,Shellcode,Advanced Intrusion,Exploitation,not consistent,Exploitation,,Sure,Exploitation,Credential Access,Sure
+UNSW-NB15,Worms,Advanced Intrusion,Advanced Intrusion,consistent,None of these fits,,Unsure,Advanced Intrusion,,Sure
+CIC-IDS2017,Bot,Command and Control,Command and Control,consistent,Command and Control,,Fairly sure,Command and Control,Advanced Intrusion,Sure
+CIC-IDS2017,DDoS,Impact / Availability,Impact / Availability,consistent,Impact / Availability,,Sure,Impact / Availability,,Sure
+CIC-IDS2017,DoS GoldenEye,Impact / Availability,Impact / Availability,consistent,Impact / Availability,,Sure,Impact / Availability,,Sure
+CIC-IDS2017,DoS Hulk,Impact / Availability,Impact / Availability,consistent,Impact / Availability,,Sure,Impact / Availability,,Sure
+CIC-IDS2017,DoS Slowhttptest,Impact / Availability,Impact / Availability,consistent,Impact / Availability,,Sure,Impact / Availability,Credential Access,Fairly sure
+CIC-IDS2017,DoS slowloris,Impact / Availability,Impact / Availability,consistent,Impact / Availability,,Sure,Impact / Availability,Exploitation,Sure
+CIC-IDS2017,FTP-Patator,Credential Access,Credential Access,consistent,Credential Access,,Sure,Credential Access,,Sure
+CIC-IDS2017,SSH-Patator,Credential Access,Credential Access,consistent,Credential Access,,Sure,Credential Access,,Sure
+CIC-IDS2017,Heartbleed,Impact / Availability,Exploitation,not consistent,Credential Access,,Sure,Exploitation,,Sure
+CIC-IDS2017,Infiltration,Advanced Intrusion,Exploitation / Reconnaissance,multi-stage chain; the study stage is a summary of its tactics,Reconnaissance,,Sure,Advanced Intrusion,Command and Control,Sure
+CIC-IDS2017,PortScan,Reconnaissance,Reconnaissance,consistent,Reconnaissance,,Sure,Reconnaissance,,Sure
+CIC-IDS2017,Web Attack - Brute Force,Exploitation,Credential Access,not consistent,Reconnaissance,,Fairly sure,Credential Access,,Sure
+CIC-IDS2017,Web Attack - XSS,Exploitation,Exploitation,consistent,Exploitation,,Fairly sure,Exploitation,Credential Access,Sure
+CIC-IDS2017,Web Attack - SQL Injection,Exploitation,Exploitation,consistent,Exploitation,Credential Access,Fairly sure,Exploitation,,Sure

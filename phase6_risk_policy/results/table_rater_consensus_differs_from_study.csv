@@ -1,0 +1,3 @@
+Dataset,Class,Study stage,ATT&CK-implied stage,ATT&CK verdict,Rater A,Rater A also plausible,Rater A certainty,Rater B,Rater B also plausible,Rater B certainty
+UNSW-NB15,Fuzzers,Exploitation,,no direct technique; nearest techniques do not support the study stage,Impact / Availability,,Sure,Impact / Availability,,Fairly sure
+UNSW-NB15,Shellcode,Advanced Intrusion,Exploitation,not consistent,Exploitation,,Sure,Exploitation,Credential Access,Sure

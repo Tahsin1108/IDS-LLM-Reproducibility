@@ -1,0 +1,43 @@
+{
+ "baseline_severity": {
+  "Normal": 0.0,
+  "Reconnaissance": 3.0,
+  "Credential Access": 6.0,
+  "Exploitation": 6.5,
+  "Impact / Availability": 7.0,
+  "Command and Control": 8.0,
+  "Advanced Intrusion": 8.5
+ },
+ "baseline_thresholds": [
+  2.0,
+  5.0,
+  7.0,
+  8.5
+ ],
+ "alternative_mapping": {
+  "Shellcode": "Exploitation",
+  "Fuzzers": "Impact / Availability",
+  "Heartbleed": "Exploitation",
+  "Web Attack - Brute Force": "Credential Access"
+ },
+ "raters_mean_severity": {
+  "Normal": 0.0,
+  "Reconnaissance": 2.5,
+  "Credential Access": 7.25,
+  "Exploitation": 9.0,
+  "Impact / Availability": 6.75,
+  "Command and Control": 9.25,
+  "Advanced Intrusion": 10.0
+ },
+ "rules_mean_severity": {
+  "Normal": 0.0,
+  "Reconnaissance": 4.44,
+  "Credential Access": 5.83,
+  "Exploitation": 5.56,
+  "Impact / Availability": 4.98,
+  "Command and Control": 5.33,
+  "Advanced Intrusion": 5.26
+ },
+ "monte_carlo_draws": 1000,
+ "seed": 42
+}

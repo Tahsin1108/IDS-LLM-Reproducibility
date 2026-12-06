@@ -1,0 +1,6 @@
+verdict,count
+consistent,17
+not consistent,3
+no direct technique,1
+no ATT&CK technique,1
+multi-stage chain,1

@@ -1,0 +1,7 @@
+Stage,Study severity (confidence 1.0),Study zone,CVSS band,Elastic band
+Reconnaissance,3.0,Alert,Low,Medium
+Credential Access,6.0,Block,Medium,High
+Exploitation,6.5,Block,Medium,High
+Impact / Availability,7.0,Isolation,High,High
+Command and Control,8.0,Isolation,High,Critical
+Advanced Intrusion,8.5,Critical escalation,High,Critical

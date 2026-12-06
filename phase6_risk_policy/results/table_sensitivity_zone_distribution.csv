@@ -1,0 +1,361 @@
+Dataset,Confidence,Scenario,Zone,Share of events,Share of attack predictions
+UNSW-NB15 official,calibrated,Baseline (study policy),Monitor,0.6126050624301608,0.4664960524555065
+UNSW-NB15 official,calibrated,Baseline (study policy),Alert,0.09994898702813002,0.13764552388598955
+UNSW-NB15 official,calibrated,Baseline (study policy),Block,0.286668610017976,0.3947879031178911
+UNSW-NB15 official,calibrated,Baseline (study policy),Isolation,0.000753048632366516,0.0010370667737187207
+UNSW-NB15 official,calibrated,Baseline (study policy),Critical Escalation,2.429189136666181e-05,3.345376689415228e-05
+UNSW-NB15 official,calibrated,Severities: raters' mean,Monitor,0.4208570179274158,0.20242874347651546
+UNSW-NB15 official,calibrated,Severities: raters' mean,Alert,0.2561701404071321,0.35278669878228286
+UNSW-NB15 official,calibrated,Severities: raters' mean,Block,0.039680804547442064,0.05464672822159775
+UNSW-NB15 official,calibrated,Severities: raters' mean,Isolation,0.02697614536267794,0.03715040813595611
+UNSW-NB15 official,calibrated,Severities: raters' mean,Critical Escalation,0.2563158917553321,0.3529874213836478
+UNSW-NB15 official,calibrated,Severities: practitioner rules (Elastic + Sigma mean),Monitor,0.6180464460962931,0.4739896962397966
+UNSW-NB15 official,calibrated,Severities: practitioner rules (Elastic + Sigma mean),Alert,0.11125686245931109,0.15321825237521744
+UNSW-NB15 official,calibrated,Severities: practitioner rules (Elastic + Sigma mean),Block,0.27069669144439584,0.37279205138498595
+UNSW-NB15 official,calibrated,Severities: practitioner rules (Elastic + Sigma mean),Isolation,0.0,0.0
+UNSW-NB15 official,calibrated,Severities: practitioner rules (Elastic + Sigma mean),Critical Escalation,0.0,0.0
+UNSW-NB15 official,calibrated,Mapping: ATT&CK / rater alternative (4 classes),Monitor,0.6125686245931108,0.4664458718051653
+UNSW-NB15 official,calibrated,Mapping: ATT&CK / rater alternative (4 classes),Alert,0.10056843025797989,0.13849859494179045
+UNSW-NB15 official,calibrated,Mapping: ATT&CK / rater alternative (4 classes),Block,0.28623135597337607,0.39418573531379636
+UNSW-NB15 official,calibrated,Mapping: ATT&CK / rater alternative (4 classes),Isolation,0.000631589175533207,0.0008697979392479593
+UNSW-NB15 official,calibrated,Mapping: ATT&CK / rater alternative (4 classes),Critical Escalation,0.0,0.0
+UNSW-NB15 official,calibrated,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Monitor,0.6159573434387602,0.4711126722868995
+UNSW-NB15 official,calibrated,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Alert,0.09249137637856483,0.12737521744948482
+UNSW-NB15 official,calibrated,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Block,0.29121119370354176,0.40104375752709753
+UNSW-NB15 official,calibrated,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Isolation,0.0003157945877666035,0.00043489896962397965
+UNSW-NB15 official,calibrated,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Critical Escalation,2.429189136666181e-05,3.345376689415228e-05
+UNSW-NB15 official,calibrated,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Monitor,0.3044502744983724,0.04211829251973772
+UNSW-NB15 official,calibrated,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Alert,0.3786741485692076,0.5214940452294928
+UNSW-NB15 official,calibrated,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Block,0.3160982364086868,0.43531714171015656
+UNSW-NB15 official,calibrated,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Isolation,0.0007773405237331779,0.001070520540612873
+UNSW-NB15 official,calibrated,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Critical Escalation,0.0,0.0
+UNSW-NB15 official,calibrated,Thresholds: all -0.5,Monitor,0.4755380653937716,0.2777331727552522
+UNSW-NB15 official,calibrated,Thresholds: all -0.5,Alert,0.22287810328912208,0.3069383112538472
+UNSW-NB15 official,calibrated,Thresholds: all -0.5,Block,0.06686343098673662,0.09208149337615415
+UNSW-NB15 official,calibrated,Thresholds: all -0.5,Isolation,0.2345139192537531,0.3229626655961461
+UNSW-NB15 official,calibrated,Thresholds: all -0.5,Critical Escalation,0.00020648107661662537,0.0002843570186002944
+UNSW-NB15 official,calibrated,Thresholds: all +0.5,Monitor,0.626742943205558,0.4859661447879031
+UNSW-NB15 official,calibrated,Thresholds: all +0.5,Alert,0.09188407909439829,0.126538873277131
+UNSW-NB15 official,calibrated,Thresholds: all +0.5,Block,0.28103289122091046,0.38702662919844777
+UNSW-NB15 official,calibrated,Thresholds: all +0.5,Isolation,0.0003400864791332653,0.0004683527365181319
+UNSW-NB15 official,calibrated,Thresholds: all +0.5,Critical Escalation,0.0,0.0
+UNSW-NB15 official,calibrated,Thresholds: all -1.0,Monitor,0.38404265656123987,0.15172955974842767
+UNSW-NB15 official,calibrated,Thresholds: all -1.0,Alert,0.29908176650634016,0.41188277800080286
+UNSW-NB15 official,calibrated,Thresholds: all -1.0,Block,0.05338143127823932,0.07351465274989964
+UNSW-NB15 official,calibrated,Thresholds: all -1.0,Isolation,0.26315405917504736,0.3624046567643517
+UNSW-NB15 official,calibrated,Thresholds: all -1.0,Critical Escalation,0.0003400864791332653,0.0004683527365181319
+UNSW-NB15 official,calibrated,Thresholds: all +1.0,Monitor,0.6371398727104892,0.5002843570186003
+UNSW-NB15 official,calibrated,Thresholds: all +1.0,Alert,0.09936598163533013,0.1368426334805299
+UNSW-NB15 official,calibrated,Thresholds: all +1.0,Block,0.26328766457756403,0.3625886524822695
+UNSW-NB15 official,calibrated,Thresholds: all +1.0,Isolation,0.00020648107661662537,0.0002843570186002944
+UNSW-NB15 official,calibrated,Thresholds: all +1.0,Critical Escalation,0.0,0.0
+UNSW-NB15 official,calibrated,Asset criticality 0.8 (low tier),Monitor,0.626742943205558,0.4859661447879031
+UNSW-NB15 official,calibrated,Asset criticality 0.8 (low tier),Alert,0.11736627313802653,0.16163187474909674
+UNSW-NB15 official,calibrated,Asset criticality 0.8 (low tier),Block,0.2558907836564155,0.35240198046300014
+UNSW-NB15 official,calibrated,Asset criticality 0.8 (low tier),Isolation,0.0,0.0
+UNSW-NB15 official,calibrated,Asset criticality 0.8 (low tier),Critical Escalation,0.0,0.0
+UNSW-NB15 official,calibrated,Asset criticality 1.2 (high tier),Monitor,0.5940946412087645,0.44100428208216247
+UNSW-NB15 official,calibrated,Asset criticality 1.2 (high tier),Alert,0.09494485740659768,0.1307540479057942
+UNSW-NB15 official,calibrated,Asset criticality 1.2 (high tier),Block,0.037045134334159256,0.05101699451358223
+UNSW-NB15 official,calibrated,Asset criticality 1.2 (high tier),Isolation,0.2735752805713453,0.376756322761943
+UNSW-NB15 official,calibrated,Asset criticality 1.2 (high tier),Critical Escalation,0.0003400864791332653,0.0004683527365181319
+UNSW-NB15 official,raw,Baseline (study policy),Monitor,0.3348029927610164,0.083918774253981
+UNSW-NB15 official,raw,Baseline (study policy),Alert,0.3387747169994656,0.4665462331058477
+UNSW-NB15 official,raw,Baseline (study policy),Block,0.3247218578438517,0.4471932289575806
+UNSW-NB15 official,raw,Baseline (study policy),Isolation,0.0017004323956663265,0.0023417636825906595
+UNSW-NB15 official,raw,Baseline (study policy),Critical Escalation,0.0,0.0
+UNSW-NB15 official,raw,Severities: raters' mean,Monitor,0.3437788466209979,0.09627994112137027
+UNSW-NB15 official,raw,Severities: raters' mean,Alert,0.18167905553126368,0.2502007226013649
+UNSW-NB15 official,raw,Severities: raters' mean,Block,0.1569256182286353,0.21611133413622374
+UNSW-NB15 official,raw,Severities: raters' mean,Isolation,0.10950784628091143,0.1508095811588385
+UNSW-NB15 official,raw,Severities: raters' mean,Critical Escalation,0.2081086333381917,0.2865984209822026
+UNSW-NB15 official,raw,Severities: practitioner rules (Elastic + Sigma mean),Monitor,0.3729048243696254,0.13639100762745884
+UNSW-NB15 official,raw,Severities: practitioner rules (Elastic + Sigma mean),Alert,0.3796944080066074,0.5228991034390472
+UNSW-NB15 official,raw,Severities: practitioner rules (Elastic + Sigma mean),Block,0.2474007676237672,0.3407098889334939
+UNSW-NB15 official,raw,Severities: practitioner rules (Elastic + Sigma mean),Isolation,0.0,0.0
+UNSW-NB15 official,raw,Severities: practitioner rules (Elastic + Sigma mean),Critical Escalation,0.0,0.0
+UNSW-NB15 official,raw,Mapping: ATT&CK / rater alternative (4 classes),Monitor,0.33464509546713306,0.08370132476916901
+UNSW-NB15 official,raw,Mapping: ATT&CK / rater alternative (4 classes),Alert,0.3176407715104698,0.4374414559079352
+UNSW-NB15 official,raw,Mapping: ATT&CK / rater alternative (4 classes),Block,0.34764125734829715,0.4787568580222133
+UNSW-NB15 official,raw,Mapping: ATT&CK / rater alternative (4 classes),Isolation,7.287567409998542e-05,0.00010036130068245685
+UNSW-NB15 official,raw,Mapping: ATT&CK / rater alternative (4 classes),Critical Escalation,0.0,0.0
+UNSW-NB15 official,raw,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Monitor,0.35534178691152896,0.11220393416298675
+UNSW-NB15 official,raw,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Alert,0.2975999611329738,0.4098420982202596
+UNSW-NB15 official,raw,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Block,0.3460501384637808,0.4765656362906463
+UNSW-NB15 official,raw,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Isolation,0.001008113491716465,0.0013883313261073198
+UNSW-NB15 official,raw,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Critical Escalation,0.0,0.0
+UNSW-NB15 official,raw,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Monitor,0.2738667832677452,0.0
+UNSW-NB15 official,raw,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Alert,0.2844701938492931,0.3917603372139703
+UNSW-NB15 official,raw,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Block,0.43996259048729536,0.605897899103439
+UNSW-NB15 official,raw,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Isolation,0.0017004323956663265,0.0023417636825906595
+UNSW-NB15 official,raw,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Critical Escalation,0.0,0.0
+UNSW-NB15 official,raw,Thresholds: all -0.5,Monitor,0.2927172909682748,0.02596012310986217
+UNSW-NB15 official,raw,Thresholds: all -0.5,Alert,0.32598503619491814,0.44893282483607655
+UNSW-NB15 official,raw,Thresholds: all -0.5,Block,0.24514162172666765,0.33759868861233777
+UNSW-NB15 official,raw,Thresholds: all -0.5,Isolation,0.13585240246805616,0.18709019135554664
+UNSW-NB15 official,raw,Thresholds: all -0.5,Critical Escalation,0.0003036486420832726,0.0004181720861769035
+UNSW-NB15 official,raw,Thresholds: all +0.5,Monitor,0.38655686731768935,0.15519202462197243
+UNSW-NB15 official,raw,Thresholds: all +0.5,Alert,0.3275883010251178,0.4511407734510906
+UNSW-NB15 official,raw,Thresholds: all +0.5,Block,0.28494388573094304,0.39241268566840626
+UNSW-NB15 official,raw,Thresholds: all +0.5,Isolation,0.0009109459262498178,0.0012545162585307105
+UNSW-NB15 official,raw,Thresholds: all +0.5,Critical Escalation,0.0,0.0
+UNSW-NB15 official,raw,Thresholds: all -1.0,Monitor,0.2791259777486275,0.007242740532583969
+UNSW-NB15 official,raw,Thresholds: all -1.0,Alert,0.2792109993684108,0.3845175966813863
+UNSW-NB15 official,raw,Thresholds: all -1.0,Block,0.20880095224214157,0.28755185333868594
+UNSW-NB15 official,raw,Thresholds: all -1.0,Isolation,0.23195112471457027,0.3194332931888131
+UNSW-NB15 official,raw,Thresholds: all -1.0,Critical Escalation,0.0009109459262498178,0.0012545162585307105
+UNSW-NB15 official,raw,Thresholds: all +1.0,Monitor,0.45502356313462566,0.24948146661314063
+UNSW-NB15 official,raw,Thresholds: all +1.0,Alert,0.31211436622455424,0.4298307239395156
+UNSW-NB15 official,raw,Thresholds: all +1.0,Block,0.23255842199873683,0.32026963736116687
+UNSW-NB15 official,raw,Thresholds: all +1.0,Isolation,0.0003036486420832726,0.0004181720861769035
+UNSW-NB15 official,raw,Thresholds: all +1.0,Critical Escalation,0.0,0.0
+UNSW-NB15 official,raw,Asset criticality 0.8 (low tier),Monitor,0.38655686731768935,0.15519202462197243
+UNSW-NB15 official,raw,Asset criticality 0.8 (low tier),Alert,0.4239906719137152,0.583902047370534
+UNSW-NB15 official,raw,Asset criticality 0.8 (low tier),Block,0.18945246076859545,0.2609059280074936
+UNSW-NB15 official,raw,Asset criticality 0.8 (low tier),Isolation,0.0,0.0
+UNSW-NB15 official,raw,Asset criticality 0.8 (low tier),Critical Escalation,0.0,0.0
+UNSW-NB15 official,raw,Asset criticality 1.2 (high tier),Monitor,0.3017781664480396,0.03843837816138097
+UNSW-NB15 official,raw,Asset criticality 1.2 (high tier),Alert,0.276538891318078,0.38083768232302956
+UNSW-NB15 official,raw,Asset criticality 1.2 (high tier),Block,0.168439974736433,0.23196841964405193
+UNSW-NB15 official,raw,Asset criticality 1.2 (high tier),Isolation,0.251688286449983,0.34661447879031176
+UNSW-NB15 official,raw,Asset criticality 1.2 (high tier),Critical Escalation,0.0015546810474663557,0.002141041081225746
+UNSW-NB15 conservative,calibrated,Baseline (study policy),Monitor,0.7239358249095799,0.5534755347553475
+UNSW-NB15 conservative,calibrated,Baseline (study policy),Alert,0.14049893350644532,0.22725227252272523
+UNSW-NB15 conservative,calibrated,Baseline (study policy),Block,0.134248353890383,0.21714217142171421
+UNSW-NB15 conservative,calibrated,Baseline (study policy),Isolation,0.0012983399795975146,0.0021000210002100022
+UNSW-NB15 conservative,calibrated,Baseline (study policy),Critical Escalation,1.854771399425021e-05,3.000030000300003e-05
+UNSW-NB15 conservative,calibrated,Severities: raters' mean,Monitor,0.671835296299731,0.46920469204692045
+UNSW-NB15 conservative,calibrated,Severities: raters' mean,Alert,0.14741723082630065,0.23844238442384424
+UNSW-NB15 conservative,calibrated,Severities: raters' mean,Block,0.05165538347398683,0.08355083550835508
+UNSW-NB15 conservative,calibrated,Severities: raters' mean,Isolation,0.035481776871000646,0.05739057390573906
+UNSW-NB15 conservative,calibrated,Severities: raters' mean,Critical Escalation,0.0936103125289808,0.15141151411514114
+UNSW-NB15 conservative,calibrated,Severities: practitioner rules (Elastic + Sigma mean),Monitor,0.7405174812204396,0.5802958029580296
+UNSW-NB15 conservative,calibrated,Severities: practitioner rules (Elastic + Sigma mean),Alert,0.1511638690531392,0.24450244502445023
+UNSW-NB15 conservative,calibrated,Severities: practitioner rules (Elastic + Sigma mean),Block,0.10831864972642122,0.17520175201752017
+UNSW-NB15 conservative,calibrated,Severities: practitioner rules (Elastic + Sigma mean),Isolation,0.0,0.0
+UNSW-NB15 conservative,calibrated,Severities: practitioner rules (Elastic + Sigma mean),Critical Escalation,0.0,0.0
+UNSW-NB15 conservative,calibrated,Mapping: ATT&CK / rater alternative (4 classes),Monitor,0.7271445794305852,0.5586655866558665
+UNSW-NB15 conservative,calibrated,Mapping: ATT&CK / rater alternative (4 classes),Alert,0.13844013725308355,0.2239222392223922
+UNSW-NB15 conservative,calibrated,Mapping: ATT&CK / rater alternative (4 classes),Block,0.13319113419271075,0.21543215432154322
+UNSW-NB15 conservative,calibrated,Mapping: ATT&CK / rater alternative (4 classes),Isolation,0.0012241491236205137,0.001980019800198002
+UNSW-NB15 conservative,calibrated,Mapping: ATT&CK / rater alternative (4 classes),Critical Escalation,0.0,0.0
+UNSW-NB15 conservative,calibrated,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Monitor,0.7369748678475377,0.5745657456574566
+UNSW-NB15 conservative,calibrated,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Alert,0.11751831586756932,0.1900819008190082
+UNSW-NB15 conservative,calibrated,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Block,0.1449874802930539,0.23451234512345123
+UNSW-NB15 conservative,calibrated,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Isolation,0.0005007882778447556,0.0008100081000810009
+UNSW-NB15 conservative,calibrated,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Critical Escalation,1.854771399425021e-05,3.000030000300003e-05
+UNSW-NB15 conservative,calibrated,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Monitor,0.3824538625614393,0.0011400114001140012
+UNSW-NB15 conservative,calibrated,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Alert,0.43548177687100065,0.7043770437704377
+UNSW-NB15 conservative,calibrated,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Block,0.18074747287396828,0.2923529235292353
+UNSW-NB15 conservative,calibrated,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Isolation,0.0013168876935917648,0.002130021300213002
+UNSW-NB15 conservative,calibrated,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Critical Escalation,0.0,0.0
+UNSW-NB15 conservative,calibrated,Thresholds: all -0.5,Monitor,0.6555318556987851,0.44283442834428344
+UNSW-NB15 conservative,calibrated,Thresholds: all -0.5,Alert,0.18037651859408327,0.2917529175291753
+UNSW-NB15 conservative,calibrated,Thresholds: all -0.5,Block,0.0976351664657331,0.15792157921579217
+UNSW-NB15 conservative,calibrated,Thresholds: all -0.5,Isolation,0.06610405267550774,0.10692106921069211
+UNSW-NB15 conservative,calibrated,Thresholds: all -0.5,Critical Escalation,0.00035240656589075395,0.0005700057000570006
+UNSW-NB15 conservative,calibrated,Thresholds: all +0.5,Monitor,0.7469164425484559,0.5906459064590646
+UNSW-NB15 conservative,calibrated,Thresholds: all +0.5,Alert,0.12065287953259761,0.1951519515195152
+UNSW-NB15 conservative,calibrated,Thresholds: all +0.5,Block,0.13207827135305575,0.21363213632136321
+UNSW-NB15 conservative,calibrated,Thresholds: all +0.5,Isolation,0.00035240656589075395,0.0005700057000570006
+UNSW-NB15 conservative,calibrated,Thresholds: all +0.5,Critical Escalation,0.0,0.0
+UNSW-NB15 conservative,calibrated,Thresholds: all -1.0,Monitor,0.44106463878326996,0.0959409594095941
+UNSW-NB15 conservative,calibrated,Thresholds: all -1.0,Alert,0.37687100064917,0.6095760957609576
+UNSW-NB15 conservative,calibrated,Thresholds: all -1.0,Block,0.07934712046740239,0.12834128341283413
+UNSW-NB15 conservative,calibrated,Thresholds: all -1.0,Isolation,0.1023648335342669,0.16557165571655716
+UNSW-NB15 conservative,calibrated,Thresholds: all -1.0,Critical Escalation,0.00035240656589075395,0.0005700057000570006
+UNSW-NB15 conservative,calibrated,Thresholds: all +1.0,Monitor,0.7650561068348326,0.6199861998619987
+UNSW-NB15 conservative,calibrated,Thresholds: all +1.0,Alert,0.13222665306500975,0.21387213872138722
+UNSW-NB15 conservative,calibrated,Thresholds: all +1.0,Block,0.1023648335342669,0.16557165571655716
+UNSW-NB15 conservative,calibrated,Thresholds: all +1.0,Isolation,0.00035240656589075395,0.0005700057000570006
+UNSW-NB15 conservative,calibrated,Thresholds: all +1.0,Critical Escalation,0.0,0.0
+UNSW-NB15 conservative,calibrated,Asset criticality 0.8 (low tier),Monitor,0.7469164425484559,0.5906459064590646
+UNSW-NB15 conservative,calibrated,Asset criticality 0.8 (low tier),Alert,0.16436984141704536,0.26586265862658626
+UNSW-NB15 conservative,calibrated,Asset criticality 0.8 (low tier),Block,0.08871371603449875,0.14349143491434915
+UNSW-NB15 conservative,calibrated,Asset criticality 0.8 (low tier),Isolation,0.0,0.0
+UNSW-NB15 conservative,calibrated,Asset criticality 0.8 (low tier),Critical Escalation,0.0,0.0
+UNSW-NB15 conservative,calibrated,Asset criticality 1.2 (high tier),Monitor,0.712899935083001,0.5356253562535626
+UNSW-NB15 conservative,calibrated,Asset criticality 1.2 (high tier),Alert,0.10906055828619123,0.17640176401764018
+UNSW-NB15 conservative,calibrated,Asset criticality 1.2 (high tier),Block,0.066493554669387,0.1075510755107551
+UNSW-NB15 conservative,calibrated,Asset criticality 1.2 (high tier),Isolation,0.1110080682555875,0.1795517955179552
+UNSW-NB15 conservative,calibrated,Asset criticality 1.2 (high tier),Critical Escalation,0.0005378837058332561,0.0008700087000870009
+UNSW-NB15 conservative,raw,Baseline (study policy),Monitor,0.43271816748585734,0.08244082440824409
+UNSW-NB15 conservative,raw,Baseline (study policy),Alert,0.39310025039413893,0.6358263582635826
+UNSW-NB15 conservative,raw,Baseline (study policy),Block,0.17253083557451543,0.2790627906279063
+UNSW-NB15 conservative,raw,Baseline (study policy),Isolation,0.0016507465454882685,0.0026700267002670026
+UNSW-NB15 conservative,raw,Baseline (study policy),Critical Escalation,0.0,0.0
+UNSW-NB15 conservative,raw,Severities: raters' mean,Monitor,0.4401558007975517,0.0944709447094471
+UNSW-NB15 conservative,raw,Severities: raters' mean,Alert,0.1769080960771585,0.2861428614286143
+UNSW-NB15 conservative,raw,Severities: raters' mean,Block,0.22084763052953724,0.35721357213572136
+UNSW-NB15 conservative,raw,Severities: raters' mean,Isolation,0.10012056014096263,0.16194161941619417
+UNSW-NB15 conservative,raw,Severities: raters' mean,Critical Escalation,0.06196791245478995,0.1002310023100231
+UNSW-NB15 conservative,raw,Severities: practitioner rules (Elastic + Sigma mean),Monitor,0.44086061392933323,0.0956109561095611
+UNSW-NB15 conservative,raw,Severities: practitioner rules (Elastic + Sigma mean),Alert,0.4727255865714551,0.7646176461764618
+UNSW-NB15 conservative,raw,Severities: practitioner rules (Elastic + Sigma mean),Block,0.08641379949921173,0.13977139771397715
+UNSW-NB15 conservative,raw,Severities: practitioner rules (Elastic + Sigma mean),Isolation,0.0,0.0
+UNSW-NB15 conservative,raw,Severities: practitioner rules (Elastic + Sigma mean),Critical Escalation,0.0,0.0
+UNSW-NB15 conservative,raw,Mapping: ATT&CK / rater alternative (4 classes),Monitor,0.43256978577390337,0.08220082200822008
+UNSW-NB15 conservative,raw,Mapping: ATT&CK / rater alternative (4 classes),Alert,0.3634795511453213,0.5879158791587916
+UNSW-NB15 conservative,raw,Mapping: ATT&CK / rater alternative (4 classes),Block,0.20385792451080403,0.32973329733297335
+UNSW-NB15 conservative,raw,Mapping: ATT&CK / rater alternative (4 classes),Isolation,9.273856997125104e-05,0.00015000150001500014
+UNSW-NB15 conservative,raw,Mapping: ATT&CK / rater alternative (4 classes),Critical Escalation,0.0,0.0
+UNSW-NB15 conservative,raw,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Monitor,0.4496522303626078,0.10983109831098312
+UNSW-NB15 conservative,raw,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Alert,0.34830752109802465,0.5633756337563376
+UNSW-NB15 conservative,raw,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Block,0.20113141055364928,0.3253232532325323
+UNSW-NB15 conservative,raw,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Isolation,0.0009088379857182602,0.0014700147001470015
+UNSW-NB15 conservative,raw,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Critical Escalation,0.0,0.0
+UNSW-NB15 conservative,raw,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Monitor,0.3817490494296578,0.0
+UNSW-NB15 conservative,raw,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Alert,0.28183251414263194,0.45585455854558543
+UNSW-NB15 conservative,raw,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Block,0.334767689882222,0.5414754147541475
+UNSW-NB15 conservative,raw,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Isolation,0.0016507465454882685,0.0026700267002670026
+UNSW-NB15 conservative,raw,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Critical Escalation,0.0,0.0
+UNSW-NB15 conservative,raw,Thresholds: all -0.5,Monitor,0.4031716590930168,0.03465034650346503
+UNSW-NB15 conservative,raw,Thresholds: all -0.5,Alert,0.3449503848650654,0.5579455794557946
+UNSW-NB15 conservative,raw,Thresholds: all -0.5,Block,0.2224241862190485,0.3597635976359764
+UNSW-NB15 conservative,raw,Thresholds: all -0.5,Isolation,0.02934248353890383,0.04746047460474605
+UNSW-NB15 conservative,raw,Thresholds: all -0.5,Critical Escalation,0.00011128628396550125,0.00018000180001800017
+UNSW-NB15 conservative,raw,Thresholds: all +0.5,Monitor,0.47804878048780486,0.15576155761557617
+UNSW-NB15 conservative,raw,Thresholds: all +0.5,Alert,0.40064916998979877,0.6480364803648037
+UNSW-NB15 conservative,raw,Thresholds: all +0.5,Block,0.12052304553463786,0.1949419494194942
+UNSW-NB15 conservative,raw,Thresholds: all +0.5,Isolation,0.0007790039877585088,0.0012600126001260012
+UNSW-NB15 conservative,raw,Thresholds: all +0.5,Critical Escalation,0.0,0.0
+UNSW-NB15 conservative,raw,Thresholds: all -1.0,Monitor,0.3889084670314384,0.011580115801158012
+UNSW-NB15 conservative,raw,Thresholds: all -1.0,Alert,0.2746730965408513,0.44427444274442746
+UNSW-NB15 conservative,raw,Thresholds: all -1.0,Block,0.2566261708244459,0.4150841508415084
+UNSW-NB15 conservative,raw,Thresholds: all -1.0,Isolation,0.07901326161550588,0.12780127801278013
+UNSW-NB15 conservative,raw,Thresholds: all -1.0,Critical Escalation,0.0007790039877585088,0.0012600126001260012
+UNSW-NB15 conservative,raw,Thresholds: all +1.0,Monitor,0.5404989335064453,0.25677256772567725
+UNSW-NB15 conservative,raw,Thresholds: all +1.0,Alert,0.3797088008902903,0.6141661416614166
+UNSW-NB15 conservative,raw,Thresholds: all +1.0,Block,0.07968097931929889,0.12888128881288813
+UNSW-NB15 conservative,raw,Thresholds: all +1.0,Isolation,0.00011128628396550125,0.00018000180001800017
+UNSW-NB15 conservative,raw,Thresholds: all +1.0,Critical Escalation,0.0,0.0
+UNSW-NB15 conservative,raw,Asset criticality 0.8 (low tier),Monitor,0.47804878048780486,0.15576155761557617
+UNSW-NB15 conservative,raw,Asset criticality 0.8 (low tier),Alert,0.46832977835481776,0.7575075750757507
+UNSW-NB15 conservative,raw,Asset criticality 0.8 (low tier),Block,0.05362144115737735,0.08673086730867309
+UNSW-NB15 conservative,raw,Asset criticality 0.8 (low tier),Isolation,0.0,0.0
+UNSW-NB15 conservative,raw,Asset criticality 0.8 (low tier),Critical Escalation,0.0,0.0
+UNSW-NB15 conservative,raw,Asset criticality 1.2 (high tier),Monitor,0.41064638783269963,0.046740467404674045
+UNSW-NB15 conservative,raw,Asset criticality 1.2 (high tier),Alert,0.28099786701289065,0.45450454504545046
+UNSW-NB15 conservative,raw,Asset criticality 1.2 (high tier),Block,0.2146341463414634,0.34716347163471634
+UNSW-NB15 conservative,raw,Asset criticality 1.2 (high tier),Isolation,0.09223778169340628,0.14919149191491915
+UNSW-NB15 conservative,raw,Asset criticality 1.2 (high tier),Critical Escalation,0.0014838171195400167,0.002400024000240002
+CIC-IDS2017 Protocol B,calibrated,Baseline (study policy),Monitor,0.8212775698166052,0.016814814814814814
+CIC-IDS2017 Protocol B,calibrated,Baseline (study policy),Alert,0.06016211994721676,0.33096296296296296
+CIC-IDS2017 Protocol B,calibrated,Baseline (study policy),Block,0.04680472894729755,0.2574814814814815
+CIC-IDS2017 Protocol B,calibrated,Baseline (study policy),Isolation,0.07175558128888052,0.3947407407407407
+CIC-IDS2017 Protocol B,calibrated,Baseline (study policy),Critical Escalation,0.0,0.0
+CIC-IDS2017 Protocol B,calibrated,Severities: raters' mean,Monitor,0.8212371744809199,0.016592592592592593
+CIC-IDS2017 Protocol B,calibrated,Severities: raters' mean,Alert,0.05951579457625293,0.3274074074074074
+CIC-IDS2017 Protocol B,calibrated,Severities: raters' mean,Block,0.1147900789055557,0.6314814814814815
+CIC-IDS2017 Protocol B,calibrated,Severities: raters' mean,Isolation,0.0034470686451404412,0.018962962962962963
+CIC-IDS2017 Protocol B,calibrated,Severities: raters' mean,Critical Escalation,0.0010098833921309885,0.005555555555555556
+CIC-IDS2017 Protocol B,calibrated,Severities: practitioner rules (Elastic + Sigma mean),Monitor,0.8223547787682116,0.022740740740740742
+CIC-IDS2017 Protocol B,calibrated,Severities: practitioner rules (Elastic + Sigma mean),Alert,0.1735922225513694,0.954962962962963
+CIC-IDS2017 Protocol B,calibrated,Severities: practitioner rules (Elastic + Sigma mean),Block,0.004052998680419034,0.022296296296296297
+CIC-IDS2017 Protocol B,calibrated,Severities: practitioner rules (Elastic + Sigma mean),Isolation,0.0,0.0
+CIC-IDS2017 Protocol B,calibrated,Severities: practitioner rules (Elastic + Sigma mean),Critical Escalation,0.0,0.0
+CIC-IDS2017 Protocol B,calibrated,Mapping: ATT&CK / rater alternative (4 classes),Monitor,0.8212910349285003,0.016888888888888887
+CIC-IDS2017 Protocol B,calibrated,Mapping: ATT&CK / rater alternative (4 classes),Alert,0.06018905017100692,0.33111111111111113
+CIC-IDS2017 Protocol B,calibrated,Mapping: ATT&CK / rater alternative (4 classes),Block,0.046764333611612315,0.25725925925925924
+CIC-IDS2017 Protocol B,calibrated,Mapping: ATT&CK / rater alternative (4 classes),Isolation,0.07175558128888052,0.3947407407407407
+CIC-IDS2017 Protocol B,calibrated,Mapping: ATT&CK / rater alternative (4 classes),Critical Escalation,0.0,0.0
+CIC-IDS2017 Protocol B,calibrated,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Monitor,0.8216680580615625,0.018962962962962963
+CIC-IDS2017 Protocol B,calibrated,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Alert,0.05942153879298737,0.3268888888888889
+CIC-IDS2017 Protocol B,calibrated,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Block,0.11849298467670266,0.6518518518518519
+CIC-IDS2017 Protocol B,calibrated,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Isolation,0.0004174184687474753,0.0022962962962962963
+CIC-IDS2017 Protocol B,calibrated,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Critical Escalation,0.0,0.0
+CIC-IDS2017 Protocol B,calibrated,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Monitor,0.8193789890393989,0.00637037037037037
+CIC-IDS2017 Protocol B,calibrated,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Alert,0.061037352220396954,0.3357777777777778
+CIC-IDS2017 Protocol B,calibrated,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Block,0.04782807745132362,0.26311111111111113
+CIC-IDS2017 Protocol B,calibrated,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Isolation,0.07175558128888052,0.3947407407407407
+CIC-IDS2017 Protocol B,calibrated,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Critical Escalation,0.0,0.0
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all -0.5,Monitor,0.820914011795438,0.014814814814814815
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all -0.5,Alert,0.05997360838068564,0.3299259259259259
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all -0.5,Block,0.004524277596746829,0.024888888888888887
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all -0.5,Isolation,0.11417068375838203,0.6280740740740741
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all -0.5,Critical Escalation,0.0004174184687474753,0.0022962962962962963
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all +0.5,Monitor,0.8221393369778903,0.021555555555555557
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all +0.5,Alert,0.05946193412867261,0.32711111111111113
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all +0.5,Block,0.11798131042468962,0.6490370370370371
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all +0.5,Isolation,0.0004174184687474753,0.0022962962962962963
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all +0.5,Critical Escalation,0.0,0.0
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all -1.0,Monitor,0.8207524304526971,0.013925925925925927
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all -1.0,Alert,0.059663910807098805,0.32822222222222225
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all -1.0,Block,0.002935394393127407,0.016148148148148148
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all -1.0,Isolation,0.11623084587832926,0.6394074074074074
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all -1.0,Critical Escalation,0.0004174184687474753,0.0022962962962962963
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all +1.0,Monitor,0.84991786281744,0.17437037037037037
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all +1.0,Alert,0.03343387283548326,0.18392592592592594
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all +1.0,Block,0.11623084587832926,0.6394074074074074
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all +1.0,Isolation,0.0004174184687474753,0.0022962962962962963
+CIC-IDS2017 Protocol B,calibrated,Thresholds: all +1.0,Critical Escalation,0.0,0.0
+CIC-IDS2017 Protocol B,calibrated,Asset criticality 0.8 (low tier),Monitor,0.8221393369778903,0.021555555555555557
+CIC-IDS2017 Protocol B,calibrated,Asset criticality 0.8 (low tier),Alert,0.06268009587159669,0.3448148148148148
+CIC-IDS2017 Protocol B,calibrated,Asset criticality 0.8 (low tier),Block,0.11518056715051302,0.6336296296296297
+CIC-IDS2017 Protocol B,calibrated,Asset criticality 0.8 (low tier),Isolation,0.0,0.0
+CIC-IDS2017 Protocol B,calibrated,Asset criticality 0.8 (low tier),Critical Escalation,0.0,0.0
+CIC-IDS2017 Protocol B,calibrated,Asset criticality 1.2 (high tier),Monitor,0.8212237093690249,0.01651851851851852
+CIC-IDS2017 Protocol B,calibrated,Asset criticality 1.2 (high tier),Alert,0.05948886435246277,0.32725925925925925
+CIC-IDS2017 Protocol B,calibrated,Asset criticality 1.2 (high tier),Block,0.0009829531683408289,0.005407407407407408
+CIC-IDS2017 Protocol B,calibrated,Asset criticality 1.2 (high tier),Isolation,0.11777933374626343,0.6479259259259259
+CIC-IDS2017 Protocol B,calibrated,Asset criticality 1.2 (high tier),Critical Escalation,0.000525139363908114,0.0028888888888888888
+CIC-IDS2017 Protocol B,raw,Baseline (study policy),Monitor,0.8182613847521073,0.00022222222222222223
+CIC-IDS2017 Protocol B,raw,Baseline (study policy),Alert,0.06107774755608219,0.336
+CIC-IDS2017 Protocol B,raw,Baseline (study policy),Block,0.019039668219642904,0.10474074074074075
+CIC-IDS2017 Protocol B,raw,Baseline (study policy),Isolation,0.10162119947216762,0.559037037037037
+CIC-IDS2017 Protocol B,raw,Baseline (study policy),Critical Escalation,0.0,0.0
+CIC-IDS2017 Protocol B,raw,Severities: raters' mean,Monitor,0.8183960358710581,0.000962962962962963
+CIC-IDS2017 Protocol B,raw,Severities: raters' mean,Alert,0.05940807368109229,0.32681481481481484
+CIC-IDS2017 Protocol B,raw,Severities: raters' mean,Block,0.1171330083752996,0.6443703703703704
+CIC-IDS2017 Protocol B,raw,Severities: raters' mean,Isolation,0.004120324239894433,0.02266666666666667
+CIC-IDS2017 Protocol B,raw,Severities: raters' mean,Critical Escalation,0.0009425578326555893,0.005185185185185185
+CIC-IDS2017 Protocol B,raw,Severities: practitioner rules (Elastic + Sigma mean),Monitor,0.8182209894164221,0.0
+CIC-IDS2017 Protocol B,raw,Severities: practitioner rules (Elastic + Sigma mean),Alert,0.1778606630221097,0.9784444444444444
+CIC-IDS2017 Protocol B,raw,Severities: practitioner rules (Elastic + Sigma mean),Block,0.003918347561468236,0.021555555555555557
+CIC-IDS2017 Protocol B,raw,Severities: practitioner rules (Elastic + Sigma mean),Isolation,0.0,0.0
+CIC-IDS2017 Protocol B,raw,Severities: practitioner rules (Elastic + Sigma mean),Critical Escalation,0.0,0.0
+CIC-IDS2017 Protocol B,raw,Mapping: ATT&CK / rater alternative (4 classes),Monitor,0.8182613847521073,0.00022222222222222223
+CIC-IDS2017 Protocol B,raw,Mapping: ATT&CK / rater alternative (4 classes),Alert,0.06115853822745267,0.33644444444444443
+CIC-IDS2017 Protocol B,raw,Mapping: ATT&CK / rater alternative (4 classes),Block,0.018958877548272426,0.10429629629629629
+CIC-IDS2017 Protocol B,raw,Mapping: ATT&CK / rater alternative (4 classes),Isolation,0.10162119947216762,0.559037037037037
+CIC-IDS2017 Protocol B,raw,Mapping: ATT&CK / rater alternative (4 classes),Critical Escalation,0.0,0.0
+CIC-IDS2017 Protocol B,raw,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Monitor,0.8182883149758975,0.00037037037037037035
+CIC-IDS2017 Protocol B,raw,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Alert,0.06043142218511836,0.33244444444444443
+CIC-IDS2017 Protocol B,raw,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Block,0.12056661190854497,0.6632592592592592
+CIC-IDS2017 Protocol B,raw,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Isolation,0.000713650930439232,0.003925925925925926
+CIC-IDS2017 Protocol B,raw,"Thresholds: Elastic bands (2.2, 4.8, 7.4) + 8.5",Critical Escalation,0.0,0.0
+CIC-IDS2017 Protocol B,raw,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Monitor,0.8182209894164221,0.0
+CIC-IDS2017 Protocol B,raw,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Alert,0.058438585624646544,0.3214814814814815
+CIC-IDS2017 Protocol B,raw,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Block,0.021719225486763794,0.11948148148148148
+CIC-IDS2017 Protocol B,raw,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Isolation,0.10162119947216762,0.559037037037037
+CIC-IDS2017 Protocol B,raw,"Thresholds: CVSS bands (0.1, 4, 7, 9)",Critical Escalation,0.0,0.0
+CIC-IDS2017 Protocol B,raw,Thresholds: all -0.5,Monitor,0.8182209894164221,0.0
+CIC-IDS2017 Protocol B,raw,Thresholds: all -0.5,Alert,0.059798561926049605,0.32896296296296296
+CIC-IDS2017 Protocol B,raw,Thresholds: all -0.5,Block,0.008146392696523308,0.044814814814814814
+CIC-IDS2017 Protocol B,raw,Thresholds: all -0.5,Isolation,0.11383405596100504,0.6262222222222222
+CIC-IDS2017 Protocol B,raw,Thresholds: all -0.5,Critical Escalation,0.0,0.0
+CIC-IDS2017 Protocol B,raw,Thresholds: all +0.5,Monitor,0.8185172218781138,0.0016296296296296295
+CIC-IDS2017 Protocol B,raw,Thresholds: all +0.5,Alert,0.061777933374626344,0.33985185185185185
+CIC-IDS2017 Protocol B,raw,Thresholds: all +0.5,Block,0.11905851937629602,0.654962962962963
+CIC-IDS2017 Protocol B,raw,Thresholds: all +0.5,Isolation,0.0006463253709638327,0.0035555555555555557
+CIC-IDS2017 Protocol B,raw,Thresholds: all +0.5,Critical Escalation,0.0,0.0
+CIC-IDS2017 Protocol B,raw,Thresholds: all -1.0,Monitor,0.8182209894164221,0.0
+CIC-IDS2017 Protocol B,raw,Thresholds: all -1.0,Alert,0.058438585624646544,0.3214814814814815
+CIC-IDS2017 Protocol B,raw,Thresholds: all -1.0,Block,0.004941696065494304,0.027185185185185184
+CIC-IDS2017 Protocol B,raw,Thresholds: all -1.0,Isolation,0.11775240352247328,0.6477777777777778
+CIC-IDS2017 Protocol B,raw,Thresholds: all -1.0,Critical Escalation,0.0006463253709638327,0.0035555555555555557
+CIC-IDS2017 Protocol B,raw,Thresholds: all +1.0,Monitor,0.8477903751380174,0.16266666666666665
+CIC-IDS2017 Protocol B,raw,Thresholds: all +1.0,Alert,0.0338108959685455,0.186
+CIC-IDS2017 Protocol B,raw,Thresholds: all +1.0,Block,0.11839872889343711,0.6513333333333333
+CIC-IDS2017 Protocol B,raw,Thresholds: all +1.0,Isolation,0.0,0.0
+CIC-IDS2017 Protocol B,raw,Thresholds: all +1.0,Critical Escalation,0.0,0.0
+CIC-IDS2017 Protocol B,raw,Asset criticality 0.8 (low tier),Monitor,0.8185172218781138,0.0016296296296296295
+CIC-IDS2017 Protocol B,raw,Asset criticality 0.8 (low tier),Alert,0.06654458298548462,0.36607407407407405
+CIC-IDS2017 Protocol B,raw,Asset criticality 0.8 (low tier),Block,0.11493819513640158,0.6322962962962962
+CIC-IDS2017 Protocol B,raw,Asset criticality 0.8 (low tier),Isolation,0.0,0.0
+CIC-IDS2017 Protocol B,raw,Asset criticality 0.8 (low tier),Critical Escalation,0.0,0.0
+CIC-IDS2017 Protocol B,raw,Asset criticality 1.2 (high tier),Monitor,0.8182209894164221,0.0
+CIC-IDS2017 Protocol B,raw,Asset criticality 1.2 (high tier),Alert,0.05897719010044974,0.3244444444444444
+CIC-IDS2017 Protocol B,raw,Asset criticality 1.2 (high tier),Block,0.0039048824495731558,0.02148148148148148
+CIC-IDS2017 Protocol B,raw,Asset criticality 1.2 (high tier),Isolation,0.1179409150890044,0.6488148148148148
+CIC-IDS2017 Protocol B,raw,Asset criticality 1.2 (high tier),Critical Escalation,0.0009560229445506692,0.0052592592592592595

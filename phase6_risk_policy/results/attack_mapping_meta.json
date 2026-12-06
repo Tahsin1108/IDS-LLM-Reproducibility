@@ -1,0 +1,17 @@
+{
+ "attack_release": "ATT&CK v20.1 (mitre/cti tag ATT&CK-v20.1)",
+ "matrix_modified": "2026-07-31T18:48:31.315Z",
+ "tactic_to_stage": {
+  "reconnaissance": "Reconnaissance",
+  "discovery": "Reconnaissance",
+  "credential-access": "Credential Access",
+  "initial-access": "Exploitation",
+  "execution": "Exploitation",
+  "impact": "Impact / Availability",
+  "command-and-control": "Command and Control",
+  "persistence": "Advanced Intrusion",
+  "lateral-movement": "Advanced Intrusion",
+  "exfiltration": "Advanced Intrusion",
+  "collection": "Advanced Intrusion"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "mitre_attack": {"release": "ATT&CK v20.1", "repository": "https://github.com/mitre/cti", "tag": "ATT&CK-v20.1",
+                  "file": "enterprise-attack/enterprise-attack.json",
+                  "sha256": "f92e8ec8b0e6f56fa310063332ba8f7524330ef51286c1b7e5315f4d2ee0b042"},
+ "elastic_detection_rules": {"repository": "https://github.com/elastic/detection-rules",
+                             "commit": "02b530e75d17ecd92ff14a9adf2a5de912a685bf", "commit_date": "2026-12-05",
+                             "used": "rules/**/*.toml (not _deprecated): risk_score and threat.tactic"},
+ "sigma": {"repository": "https://github.com/SigmaHQ/sigma", "commit": "89d7fbec8e1702391a9ac36a685b9afacecd22f3",
+           "commit_date": "2026-12-06", "used": "rules/**/*.yml: level and attack.<tactic> tags (status not deprecated)"},
+ "elastic_risk_score_bands": {"source": "https://www.elastic.co/docs/solutions/security/detect-and-alert/common-rule-settings",
+                              "bands": "0-21 low, 22-47 medium, 48-73 high, 74-100 critical", "retrieved": "2026-12-06"},
+ "cvss_v3_qualitative_rating": {"source": "https://nvd.nist.gov/vuln-metrics/cvss (FIRST CVSS v3.x specification)",
+                                "bands": "None 0.0, Low 0.1-3.9, Medium 4.0-6.9, High 7.0-8.9, Critical 9.0-10.0"},
+ "dataset_class_descriptions": "Moustafa and Slay (2015) for UNSW-NB15; Sharafaldin et al. (2018) for CIC-IDS2017"
+}

@@ -1,0 +1,11 @@
+Dataset,Confidence,Predicted class,Study stage,Alternative stage,Events,Zone changed,Baseline zones,Alternative zones
+UNSW-NB15 official,calibrated,Fuzzers,Exploitation,Impact / Availability,16808,0.0017848643503093765,"{'Monitor': 15545, 'Alert': 1251, 'Block': 12}","{'Monitor': 15542, 'Alert': 1228, 'Block': 37, 'Isolation': 1}"
+UNSW-NB15 official,calibrated,Shellcode,Advanced Intrusion,Exploitation,1504,0.05784574468085106,"{'Monitor': 1028, 'Alert': 389, 'Block': 74, 'Isolation': 11, 'Critical Escalation': 2}","{'Monitor': 1028, 'Alert': 463, 'Block': 13}"
+UNSW-NB15 official,raw,Fuzzers,Exploitation,Impact / Availability,16808,0.13207996192289387,"{'Alert': 12549, 'Block': 3531, 'Monitor': 728}","{'Alert': 10491, 'Block': 5670, 'Monitor': 647}"
+UNSW-NB15 official,raw,Shellcode,Advanced Intrusion,Exploitation,1504,0.39095744680851063,"{'Alert': 894, 'Block': 475, 'Isolation': 134, 'Monitor': 1}","{'Alert': 1212, 'Block': 223, 'Monitor': 69}"
+UNSW-NB15 conservative,calibrated,Fuzzers,Exploitation,Impact / Availability,14521,0.0007575235865298533,"{'Monitor': 12772, 'Alert': 1701, 'Block': 48}","{'Monitor': 12768, 'Alert': 1704, 'Block': 43, 'Isolation': 6}"
+UNSW-NB15 conservative,calibrated,Shellcode,Advanced Intrusion,Exploitation,1487,0.16879623402824478,"{'Monitor': 903, 'Alert': 510, 'Block': 63, 'Isolation': 10, 'Critical Escalation': 1}","{'Monitor': 1080, 'Alert': 396, 'Block': 11}"
+UNSW-NB15 conservative,raw,Fuzzers,Exploitation,Impact / Availability,14521,0.14296536051236142,"{'Alert': 11596, 'Block': 2625, 'Monitor': 300}","{'Alert': 9728, 'Block': 4597, 'Monitor': 196}"
+UNSW-NB15 conservative,raw,Shellcode,Advanced Intrusion,Exploitation,1487,0.36785474108944183,"{'Alert': 952, 'Block': 450, 'Isolation': 84, 'Monitor': 1}","{'Alert': 1223, 'Block': 167, 'Monitor': 97}"
+CIC-IDS2017 Protocol B,calibrated,Web Attack - Brute Force,Exploitation,Credential Access,88,0.045454545454545456,"{'Block': 47, 'Alert': 39, 'Monitor': 2}","{'Block': 44, 'Alert': 41, 'Monitor': 3}"
+CIC-IDS2017 Protocol B,raw,Web Attack - Brute Force,Exploitation,Credential Access,88,0.06818181818181818,"{'Alert': 46, 'Block': 42}","{'Alert': 52, 'Block': 36}"

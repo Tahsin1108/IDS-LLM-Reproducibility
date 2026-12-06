@@ -1,0 +1,7 @@
+Stage,Policy zone at confidence 0.95,Rater A,Rater B
+Reconnaissance,Alert,Monitor only (log it),Monitor only (log it)
+Credential Access,Block,Block the source IP,Block the source IP
+Exploitation,Block,Isolate the affected host,Alert a SOC analyst
+Impact / Availability,Block,Block the source IP,Alert a SOC analyst
+Command and Control,Isolation,Isolate the host and escalate immediately,Isolate the affected host
+Advanced Intrusion,Isolation,Isolate the host and escalate immediately,Isolate the host and escalate immediately

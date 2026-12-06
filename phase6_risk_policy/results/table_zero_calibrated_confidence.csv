@@ -1,0 +1,7 @@
+predicted,events,correct,note
+Bot,73,3,risk 0 -> Monitor zone; confidence < 0.70 -> always routed to human review
+DoS GoldenEye,3,3,risk 0 -> Monitor zone; confidence < 0.70 -> always routed to human review
+DoS Hulk,6,0,risk 0 -> Monitor zone; confidence < 0.70 -> always routed to human review
+Web Attack - Brute Force,1,0,risk 0 -> Monitor zone; confidence < 0.70 -> always routed to human review
+Web Attack - XSS,3,0,risk 0 -> Monitor zone; confidence < 0.70 -> always routed to human review
+All,86,6,risk 0 -> Monitor zone; confidence < 0.70 -> always routed to human review

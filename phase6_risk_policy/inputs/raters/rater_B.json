@@ -1,0 +1,189 @@
+{
+ "respondent": {
+  "years_experience": "1–2",
+  "background": "Network or system administrator",
+  "rater_id": "Rater B"
+ },
+ "stage_mapping": [
+  {
+   "dataset": "UNSW-NB15",
+   "class": "Analysis",
+   "best_stage": "None of these fits",
+   "also_plausible": "Reconnaissance",
+   "certainty": "Fairly sure"
+  },
+  {
+   "dataset": "UNSW-NB15",
+   "class": "Backdoor",
+   "best_stage": "Command and Control",
+   "also_plausible": "Advanced Intrusion",
+   "certainty": "Sure"
+  },
+  {
+   "dataset": "UNSW-NB15",
+   "class": "DoS",
+   "best_stage": "Impact / Availability",
+   "also_plausible": "",
+   "certainty": "Sure"
+  },
+  {
+   "dataset": "UNSW-NB15",
+   "class": "Exploits",
+   "best_stage": "Exploitation",
+   "also_plausible": "",
+   "certainty": "Sure"
+  },
+  {
+   "dataset": "UNSW-NB15",
+   "class": "Fuzzers",
+   "best_stage": "Impact / Availability",
+   "also_plausible": "",
+   "certainty": "Fairly sure"
+  },
+  {
+   "dataset": "UNSW-NB15",
+   "class": "Generic",
+   "best_stage": "None of these fits",
+   "also_plausible": "Exploitation",
+   "certainty": "Fairly sure"
+  },
+  {
+   "dataset": "UNSW-NB15",
+   "class": "Reconnaissance",
+   "best_stage": "Reconnaissance",
+   "also_plausible": "",
+   "certainty": "Sure"
+  },
+  {
+   "dataset": "UNSW-NB15",
+   "class": "Shellcode",
+   "best_stage": "Exploitation",
+   "also_plausible": "Credential Access",
+   "certainty": "Sure"
+  },
+  {
+   "dataset": "UNSW-NB15",
+   "class": "Worms",
+   "best_stage": "Advanced Intrusion",
+   "also_plausible": "",
+   "certainty": "Sure"
+  },
+  {
+   "dataset": "CIC-IDS2017",
+   "class": "Bot",
+   "best_stage": "Command and Control",
+   "also_plausible": "Advanced Intrusion",
+   "certainty": "Sure"
+  },
+  {
+   "dataset": "CIC-IDS2017",
+   "class": "DDoS",
+   "best_stage": "Impact / Availability",
+   "also_plausible": "",
+   "certainty": "Sure"
+  },
+  {
+   "dataset": "CIC-IDS2017",
+   "class": "DoS GoldenEye",
+   "best_stage": "Impact / Availability",
+   "also_plausible": "",
+   "certainty": "Sure"
+  },
+  {
+   "dataset": "CIC-IDS2017",
+   "class": "DoS Hulk",
+   "best_stage": "Impact / Availability",
+   "also_plausible": "",
+   "certainty": "Sure"
+  },
+  {
+   "dataset": "CIC-IDS2017",
+   "class": "DoS Slowhttptest",
+   "best_stage": "Impact / Availability",
+   "also_plausible": "Credential Access",
+   "certainty": "Fairly sure"
+  },
+  {
+   "dataset": "CIC-IDS2017",
+   "class": "DoS slowloris",
+   "best_stage": "Impact / Availability",
+   "also_plausible": "Exploitation",
+   "certainty": "Sure"
+  },
+  {
+   "dataset": "CIC-IDS2017",
+   "class": "FTP-Patator",
+   "best_stage": "Credential Access",
+   "also_plausible": "",
+   "certainty": "Sure"
+  },
+  {
+   "dataset": "CIC-IDS2017",
+   "class": "SSH-Patator",
+   "best_stage": "Credential Access",
+   "also_plausible": "",
+   "certainty": "Sure"
+  },
+  {
+   "dataset": "CIC-IDS2017",
+   "class": "Heartbleed",
+   "best_stage": "Exploitation",
+   "also_plausible": "",
+   "certainty": "Sure"
+  },
+  {
+   "dataset": "CIC-IDS2017",
+   "class": "Infiltration",
+   "best_stage": "Advanced Intrusion",
+   "also_plausible": "Command and Control",
+   "certainty": "Sure"
+  },
+  {
+   "dataset": "CIC-IDS2017",
+   "class": "PortScan",
+   "best_stage": "Reconnaissance",
+   "also_plausible": "",
+   "certainty": "Sure"
+  },
+  {
+   "dataset": "CIC-IDS2017",
+   "class": "Web Attack – Brute Force",
+   "best_stage": "Credential Access",
+   "also_plausible": "",
+   "certainty": "Sure"
+  },
+  {
+   "dataset": "CIC-IDS2017",
+   "class": "Web Attack – XSS",
+   "best_stage": "Exploitation",
+   "also_plausible": "Credential Access",
+   "certainty": "Sure"
+  },
+  {
+   "dataset": "CIC-IDS2017",
+   "class": "Web Attack – SQL Injection",
+   "best_stage": "Exploitation",
+   "also_plausible": "",
+   "certainty": "Sure"
+  }
+ ],
+ "stage_severity": {
+  "Reconnaissance": 3,
+  "Credential Access": 7.5,
+  "Exploitation": 8,
+  "Impact / Availability": 7.5,
+  "Command and Control": 9.5,
+  "Advanced Intrusion": 10
+ },
+ "first_response_at_high_confidence": {
+  "Reconnaissance": "Monitor only (log it)",
+  "Credential Access": "Block the source IP",
+  "Exploitation": "Alert a SOC analyst",
+  "Impact / Availability": "Alert a SOC analyst",
+  "Command and Control": "Isolate the affected host",
+  "Advanced Intrusion": "Isolate the host and escalate immediately"
+ },
+ "comment": "Some attack classes are associated with multiple stages. Therefore, classification should be based not merely on dataset labels, but also on the attacker's actual intent.",
+ "form_version": "phase6-v1",
+ "completed_at": "Sat Dec 05 2026"
+}

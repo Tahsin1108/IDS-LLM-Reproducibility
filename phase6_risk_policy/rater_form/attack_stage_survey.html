@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attack Stage Survey</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+/* VOICE: a calm questionnaire for security colleagues; plain, precise, no decoration.
+   IDEA: a paper rating sheet, one column, numbered parts like an exam booklet.
+   PICTURE: the form itself, with a live progress line.
+   COLOUR and TYPE: land #fbfbf2 ground, ink #13242e, contour brown for part labels, magenta for the active choice. Overpass.
+   LAYOUT: one 760px column; parts stacked; stage reference before the questions. */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0d1c24);--card:light-dark(#ffffff,#14262f);--ink:light-dark(#13242e,#e6eef1);--muted:light-dark(#4f6470,#9fb3bc);--line:light-dark(#dfe3d8,#25404c);--brown:light-dark(#a8551b,#e0965c);--pick:light-dark(#d6127e,#ff5fb0);--pickbg:light-dark(#fbe3f0,#3a1630);--warn:light-dark(#fff3cf,#3b3115)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:28px max(16px,4vw) 64px;display:grid;gap:26px}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.05;font-weight:800;margin:0;text-wrap:balance}
+h2{font-size:22px;line-height:1.2;margin:0 0 4px;font-weight:800}
+.part{color:var(--brown);font-weight:600;font-size:14px;margin:0}
+p{margin:0}.muted{color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<style>
+.intro{display:grid;gap:10px}
+.prog{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.bar{flex:1 1 200px;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--pick);transition:width .2s}
+.prog span{font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+</style>
+<header class="intro">
+  <h1>Attack Stage Survey</h1>
+  <p>This survey checks the attack-stage mapping and severity scale used in an intrusion-detection study on two public datasets, UNSW-NB15 and CIC-IDS2017. Your answers are compared with the authors' choices and with the other respondents'.</p>
+  <p class="muted">About 20–30 minutes. Please answer on your own, without discussing it or looking up how others have mapped these datasets. There are no right answers; your judgement is what matters. Choose “unsure” freely.</p>
+</header>
+<div class="prog" aria-live="polite"><div class="bar"><i id="barfill"></i></div><span id="progtext">0 of 35 answered</span></div>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 18px 20px;display:grid;gap:14px}
+label.f{display:grid;gap:6px;font-weight:600}
+input[type=text],select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:10px 12px;min-height:44px;width:100%}
+textarea{min-height:88px;resize:vertical}
+:focus-visible{outline:3px solid var(--pick);outline-offset:2px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:600px){.row2{grid-template-columns:1fr}}
+</style>
+<section class="card" aria-labelledby="p1">
+  <p class="part">Part 1</p>
+  <h2 id="p1">About you</h2>
+  <div class="row2">
+    <label class="f" for="initials">Your initials<input type="text" id="initials" autocomplete="off" placeholder="e.g. MR"></label>
+    <label class="f" for="years">Years of security experience
+      <select id="years"><option value="">Choose…</option><option>Less than 1</option><option>1–2</option><option>3–5</option><option>6–10</option><option>More than 10</option></select></label>
+  </div>
+  <label class="f" for="role">Main background
+    <select id="role"><option value="">Choose…</option><option>Student (security or networking)</option><option>Researcher or academic</option><option>SOC analyst or incident responder</option><option>Network or system administrator</option><option>Penetration tester or red team</option><option>Other</option></select></label>
+</section>
+
+<style>
+.stages{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.stages li{display:grid;grid-template-columns:11em 1fr;gap:4px 14px;padding:10px 0;border-top:1px solid var(--line)}
+.stages li:first-child{border-top:0}
+.stages b{font-weight:800}
+.stages small{display:block;color:var(--muted);font-size:13px}
+@media(max-width:600px){.stages li{grid-template-columns:1fr}}
+</style>
+<section class="card" aria-labelledby="p2">
+  <p class="part">Part 2 · read before answering</p>
+  <h2 id="p2">The six attack stages</h2>
+  <p class="muted">Each attack class is to be placed in the stage that best describes what the attacker achieves with it. The related MITRE ATT&amp;CK tactics are given for orientation.</p>
+  <ul class="stages" id="stagelist"></ul>
+</section>
+
+<style>
+.q{border-top:1px solid var(--line);padding-top:16px;display:grid;gap:10px}
+.q:first-of-type{border-top:0;padding-top:0}
+.qh{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.qh b{font-size:18px;font-weight:800}
+.ds{font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:20px;padding:1px 9px;white-space:nowrap}
+.desc{color:var(--muted);font-size:15px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg label{position:relative}
+.seg input{position:absolute;opacity:0;inset:0}
+.seg span{display:inline-flex;align-items:center;min-height:40px;padding:6px 12px;border:1px solid var(--line);border-radius:20px;font-size:15px;cursor:pointer;background:var(--bg)}
+.seg input:checked+span{border-color:var(--pick);background:var(--pickbg);color:var(--ink);font-weight:600}
+.seg input:focus-visible+span{outline:3px solid var(--pick);outline-offset:2px}
+.sub{font-size:14px;font-weight:600;color:var(--muted)}
+</style>
+<section class="card" aria-labelledby="p3">
+  <p class="part">Part 3 · 23 questions</p>
+  <h2 id="p3">Which stage does each attack class belong to?</h2>
+  <p class="muted">Pick the single best stage. If a second stage is also reasonable, add it. The descriptions come from the datasets' own documentation.</p>
+  <div id="classes"></div>
+</section>
+
+<style>
+.sev{display:grid;grid-template-columns:12em 1fr 3.2em;gap:12px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.sev:first-of-type{border-top:0}
+.sev input{width:100%;accent-color:var(--pick);min-height:44px}
+.sev output{font-weight:800;font-variant-numeric:tabular-nums;text-align:right}
+.sev output.unset{color:var(--muted);font-weight:400}
+.scale{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);padding-left:calc(12em + 12px);padding-right:calc(3.2em + 12px)}
+@media(max-width:600px){.sev{grid-template-columns:1fr 3.2em}.sev .nm{grid-column:1/-1}.scale{padding:0}}
+</style>
+<section class="card" aria-labelledby="p4">
+  <p class="part">Part 4 · 6 questions</p>
+  <h2 id="p4">How severe is each stage?</h2>
+  <p class="muted">Suppose an event at this stage is confirmed on an ordinary company server. Rate how serious it is from 0 (harmless) to 10 (most serious). Move each slider; it starts unset.</p>
+  <div class="scale" aria-hidden="true"><span>0 harmless</span><span>5</span><span>10 most serious</span></div>
+  <div id="sevs"></div>
+</section>
+
+<section class="card" aria-labelledby="p5">
+  <p class="part">Part 5 · 6 questions</p>
+  <h2 id="p5">What should happen first?</h2>
+  <p class="muted">The detector is very confident (about 95%) that an event belongs to this stage, on an ordinary company server. What is the right first automated response?</p>
+  <div id="acts"></div>
+</section>
+
+<style>
+.done{display:grid;gap:12px}
+.btn{font:inherit;font-weight:800;font-size:16px;min-height:48px;padding:10px 20px;border-radius:8px;border:0;background:var(--pick);color:#fff;cursor:pointer;justify-self:start}
+.btn[disabled]{opacity:.45;cursor:default}
+#out{font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;min-height:160px;white-space:pre;overflow:auto}
+.msg{font-size:15px}
+.reset{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn2{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.btn2.danger{border-color:var(--pick);color:var(--pick);font-weight:600}
+</style>
+<section class="card done" aria-labelledby="p6">
+  <p class="part">Part 6</p>
+  <h2 id="p6">Comments and finish</h2>
+  <label class="f" for="comment">Anything you want to add about the stages, the classes or the scale (optional)<textarea id="comment"></textarea></label>
+  <p class="msg" id="missing"></p>
+  <button class="btn" id="copy" type="button">Copy my answers</button>
+  <p class="muted">Then paste them into a message to the author. If the button doesn't work, select everything in the box below and copy it.</p>
+  <textarea id="out" readonly aria-label="Your answers"></textarea>
+  <div class="reset"><button class="btn2" id="reset" type="button">Start over</button>
+  <span id="resetask" hidden>Clear every answer on this device? <button class="btn2 danger" id="resetyes" type="button">Yes, clear</button> <button class="btn2" id="resetno" type="button">Cancel</button></span></div>
+  <p class="muted" style="font-size:14px">Answers are kept only in this browser until you copy and send them. If someone else used this device for the survey, press Start over first.</p>
+</section>
+
+</div>
+<script>
+{
+const STAGES=[
+ ["Reconnaissance","Finding out about targets: scanning, probing, enumerating hosts and services.","Reconnaissance (TA0043), Discovery (TA0007)"],
+ ["Credential Access","Obtaining account credentials, for example by guessing or brute-forcing passwords.","Credential Access (TA0006)"],
+ ["Exploitation","Exploiting a weakness in an exposed service or application to gain access, run code or read data.","Initial Access (TA0001), Execution (TA0002)"],
+ ["Impact / Availability","Disrupting or degrading systems and services, such as making a server unavailable.","Impact (TA0040)"],
+ ["Command and Control","An attacker communicating with and controlling systems that are already compromised.","Command and Control (TA0011)"],
+ ["Advanced Intrusion","The attacker is established inside: persistence, spreading to other hosts, lateral movement or taking data out.","Persistence (TA0003), Lateral Movement (TA0008), Exfiltration (TA0010)"]];
+const CLASSES=[
+ ["UNSW-NB15","Analysis","Port scans, spam and HTML-file penetration attacks."],
+ ["UNSW-NB15","Backdoor","Stealthily bypassing normal authentication to gain hidden remote access to a system or its data."],
+ ["UNSW-NB15","DoS","Attempts to make a server or network resource unavailable by interrupting or suspending its services."],
+ ["UNSW-NB15","Exploits","Exploiting a known vulnerability in an operating system or software."],
+ ["UNSW-NB15","Fuzzers","Feeding randomly generated input to a program or network service to make it crash or hang."],
+ ["UNSW-NB15","Generic","Attacks that work against all block ciphers of a given block and key size, regardless of the cipher's structure."],
+ ["UNSW-NB15","Reconnaissance","Attacks that gather information, such as probing and scanning."],
+ ["UNSW-NB15","Shellcode","A small piece of code used as the payload when exploiting a software vulnerability."],
+ ["UNSW-NB15","Worms","Malicious code that copies itself to spread to other computers."],
+ ["CIC-IDS2017","Bot","Hosts controlled by a botnet (Ares) that gives the attacker a remote shell, file upload and download, screenshots and key logging."],
+ ["CIC-IDS2017","DDoS","Many machines flood a victim with UDP, TCP or HTTP traffic (LOIC)."],
+ ["CIC-IDS2017","DoS GoldenEye","HTTP flooding of a web server with the GoldenEye tool."],
+ ["CIC-IDS2017","DoS Hulk","Large volumes of unique HTTP requests sent to a web server with the Hulk tool."],
+ ["CIC-IDS2017","DoS Slowhttptest","Slow HTTP requests that keep server connections open until the server runs out of them."],
+ ["CIC-IDS2017","DoS slowloris","Partial HTTP requests that hold connections open with little bandwidth, exhausting the web server."],
+ ["CIC-IDS2017","FTP-Patator","Password brute-forcing against an FTP server (Patator)."],
+ ["CIC-IDS2017","SSH-Patator","Password brute-forcing against an SSH server (Patator)."],
+ ["CIC-IDS2017","Heartbleed","Exploiting the OpenSSL Heartbleed bug to read memory from the web server's process."],
+ ["CIC-IDS2017","Infiltration","A victim opens an infected file (from Dropbox or a USB stick); the attacker then runs a backdoor and scans the internal network."],
+ ["CIC-IDS2017","PortScan","Port scans of the network with Nmap, using many scan types."],
+ ["CIC-IDS2017","Web Attack – Brute Force","Password guessing against a web application's login page."],
+ ["CIC-IDS2017","Web Attack – XSS","Cross-site scripting: injecting scripts into a vulnerable web application."],
+ ["CIC-IDS2017","Web Attack – SQL Injection","Injecting SQL commands into a web application to read its database."]];
+const ACTIONS=["Monitor only (log it)","Alert a SOC analyst","Block the source IP","Isolate the affected host","Isolate the host and escalate immediately"];
+const CERT=["Sure","Fairly sure","Unsure"];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const id=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,"-");
+const KEY="attack-stage-survey-draft";
+
+document.getElementById("stagelist").innerHTML=STAGES.map(([n,d,t])=>`<li><b>${esc(n)}</b><div>${esc(d)}<small>ATT&amp;CK: ${esc(t)}</small></div></li>`).join("");
+const opts=(first)=>`<option value="">${first}</option>`+STAGES.map(s=>`<option>${esc(s[0])}</option>`).join("")+`<option>None of these fits</option>`;
+document.getElementById("classes").innerHTML=CLASSES.map(([ds,c,d],i)=>{const k="c"+i;return `<div class="q">
+ <div class="qh"><b>${esc(c)}</b><span class="ds">${esc(ds)}</span></div>
+ <p class="desc">${esc(d)}</p>
+ <div class="row2"><label class="f" for="${k}-stage">Best stage<select id="${k}-stage" data-k="${k}">${opts("Choose…")}</select></label>
+ <label class="f" for="${k}-alt">Also plausible (optional)<select id="${k}-alt">${opts("None")}</select></label></div>
+ <div><p class="sub" id="${k}-ch">How sure are you?</p><div class="seg" role="radiogroup" aria-labelledby="${k}-ch">${CERT.map((x,j)=>`<label><input type="radio" name="${k}-cert" id="${k}-cert-${j}" value="${x}"><span>${x}</span></label>`).join("")}</div></div></div>`}).join("");
+document.getElementById("sevs").innerHTML=STAGES.map(([n],i)=>`<div class="sev"><label class="nm" for="s${i}">${esc(n)}</label><input type="range" id="s${i}" min="0" max="10" step="0.5" value="5" data-set="0"><output id="s${i}-v" class="unset" for="s${i}">–</output></div>`).join("");
+document.getElementById("acts").innerHTML=STAGES.map(([n],i)=>`<div class="q"><div class="qh"><b>${esc(n)}</b></div><div class="seg" role="radiogroup" aria-label="${esc(n)}">${ACTIONS.map((a,j)=>`<label><input type="radio" name="a${i}" id="a${i}-${j}" value="${esc(a)}"><span>${esc(a)}</span></label>`).join("")}</div></div>`).join("");
+
+const $=x=>document.getElementById(x);
+const radio=n=>{const r=document.querySelector(`input[name="${n}"]:checked`);return r?r.value:""};
+function collect(){
+ const a={respondent:{initials:$("initials").value.trim(),years_experience:$("years").value,background:$("role").value},
+  stage_mapping:CLASSES.map(([ds,c],i)=>({dataset:ds,class:c,best_stage:$("c"+i+"-stage").value,also_plausible:$("c"+i+"-alt").value,certainty:radio("c"+i+"-cert")})),
+  stage_severity:Object.fromEntries(STAGES.map(([n],i)=>[n,$("s"+i).dataset.set==="1"?Number($("s"+i).value):null])),
+  first_response_at_high_confidence:Object.fromEntries(STAGES.map(([n],i)=>[n,radio("a"+i)])),
+  comment:$("comment").value.trim(),form_version:"phase6-v1",completed_at:new Date().toString()};
+ return a;
+}
+function update(){
+ const a=collect();
+ const missing=[];
+ const nMap=a.stage_mapping.filter(x=>x.best_stage&&x.certainty).length;
+ const nSev=Object.values(a.stage_severity).filter(v=>v!==null).length;
+ const nAct=Object.values(a.first_response_at_high_confidence).filter(Boolean).length;
+ const done=nMap+nSev+nAct, total=CLASSES.length+2*STAGES.length;
+ $("barfill").style.width=(100*done/total)+"%";
+ $("progtext").textContent=`${done} of ${total} answered`;
+ if(nMap<CLASSES.length)missing.push(`${CLASSES.length-nMap} stage question${CLASSES.length-nMap>1?"s":""} in Part 3 (a stage and how sure you are)`);
+ if(nSev<STAGES.length)missing.push(`${STAGES.length-nSev} slider${STAGES.length-nSev>1?"s":""} in Part 4`);
+ if(nAct<STAGES.length)missing.push(`${STAGES.length-nAct} response${STAGES.length-nAct>1?"s":""} in Part 5`);
+ if(!a.respondent.initials)missing.push("your initials in Part 1");
+ $("missing").textContent=missing.length?"Still to answer: "+missing.join("; ")+".":"All questions answered. Copy your answers and send them to the author.";
+ $("out").value="ATTACK STAGE SURVEY ANSWERS\n"+JSON.stringify(a,null,1);
+ try{localStorage.setItem(KEY,JSON.stringify(a))}catch(e){}
+}
+for(let i=0;i<STAGES.length;i++){const s=$("s"+i);s.addEventListener("input",()=>{s.dataset.set="1";const o=$("s"+i+"-v");o.textContent=Number(s.value).toFixed(1);o.classList.remove("unset");update()})}
+document.addEventListener("change",update);document.addEventListener("input",e=>{if(e.target.matches("input[type=text],textarea:not(#out)"))update()});
+// restore an unsent draft in this browser only
+try{const d=JSON.parse(localStorage.getItem(KEY)||"null");if(d){
+ $("initials").value=d.respondent.initials||"";$("years").value=d.respondent.years_experience||"";$("role").value=d.respondent.background||"";
+ d.stage_mapping.forEach((m,i)=>{if(!$("c"+i+"-stage"))return;$("c"+i+"-stage").value=m.best_stage||"";$("c"+i+"-alt").value=m.also_plausible||"";const j=CERT.indexOf(m.certainty);if(j>=0)$("c"+i+"-cert-"+j).checked=true});
+ STAGES.forEach(([n],i)=>{const v=d.stage_severity[n];if(v!==null&&v!==undefined){$("s"+i).value=v;$("s"+i).dataset.set="1";$("s"+i+"-v").textContent=Number(v).toFixed(1);$("s"+i+"-v").classList.remove("unset")}const j=ACTIONS.indexOf(d.first_response_at_high_confidence[n]);if(j>=0)$("a"+i+"-"+j).checked=true});
+ $("comment").value=d.comment||"";}}catch(e){}
+update();
+$("reset").addEventListener("click",()=>{$("resetask").hidden=false;$("reset").hidden=true});
+$("resetno").addEventListener("click",()=>{$("resetask").hidden=true;$("reset").hidden=false});
+$("resetyes").addEventListener("click",()=>{
+ try{localStorage.removeItem(KEY)}catch(e){}
+ document.querySelectorAll("select").forEach(x=>x.value="");
+ document.querySelectorAll("input[type=radio]").forEach(x=>x.checked=false);
+ $("initials").value="";$("comment").value="";
+ for(let i=0;i<STAGES.length;i++){const s=$("s"+i);s.value=5;s.dataset.set="0";$("s"+i+"-v").textContent="–";$("s"+i+"-v").classList.add("unset")}
+ $("resetask").hidden=true;$("reset").hidden=false;update();window.scrollTo(0,0)});
+$("copy").addEventListener("click",async()=>{update();const t=$("out").value;try{await navigator.clipboard.writeText(t);$("copy").textContent="Copied";setTimeout(()=>$("copy").textContent="Copy my answers",2000)}catch(e){$("out").focus();$("out").select();$("copy").textContent="Press Ctrl+C (or ⌘C) to copy"}});
+}
+</script>
+</body>
+</html>

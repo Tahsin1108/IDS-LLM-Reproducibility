@@ -1,0 +1,4 @@
+Scale,Bands (lower bound to upper bound),Inner boundaries
+Study policy zones,Monitor 0-2; Alert 2-5; Block 5-7; Isolation 7-8.5; Critical escalation 8.5-10,"2, 5, 7, 8.5"
+CVSS v3.x qualitative rating,None 0-0.1; Low 0.1-4; Medium 4-7; High 7-9; Critical 9-10,"0.1, 4, 7, 9"
+Elastic default risk score (/10),Low 0-2.2; Medium 2.2-4.8; High 4.8-7.4; Critical 7.4-10,"2.2, 4.8, 7.4"

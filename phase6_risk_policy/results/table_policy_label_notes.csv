@@ -1,0 +1,6 @@
+Item,Finding
+"Model classes (Protocol D, all 15 labels)","BENIGN, Bot, DDoS, DoS GoldenEye, DoS Hulk, DoS Slowhttptest, DoS slowloris, FTP-Patator, Heartbleed, Infiltration, PortScan, SSH-Patator, Web Attack - Brute Force, Web Attack - Sql Injection, Web Attack - XSS"
+Policy labels missing from the dataset labels,Web Attack - SQL Injection
+Dataset labels missing from the policy,Web Attack - Sql Injection
+Heartbleed stage in configs/risk_policy.yaml,Impact_Availability_Attack
+Heartbleed in the Phase 4 report set and in Protocol B predictions,0 predictions in Protocol B; none in the report sets

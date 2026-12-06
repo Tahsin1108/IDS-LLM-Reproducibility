@@ -1,0 +1,9 @@
+Comparison,Classes,Same stage,Agreement,Cohen's kappa
+Rater A vs Rater B,23,16,69.6%,0.623
+Rater A vs study mapping,23,16,69.6%,0.618
+Rater B vs study mapping,23,17,73.9%,0.678
+Rater A vs ATT&CK-implied stage (classes with one),14,10,71.4%,0.622
+Rater B vs ATT&CK-implied stage (classes with one),14,13,92.9%,0.907
+Study mapping vs ATT&CK-implied stage (classes with one),14,11,78.6%,0.729
+All raters choose the study stage,23,14,60.9%,
+Study stage named as best or 'also plausible' by every rater,23,16,69.6%,

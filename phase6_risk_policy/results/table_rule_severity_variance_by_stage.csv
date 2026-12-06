@@ -1,0 +1,3 @@
+Source,Rule-stage pairs,Eta squared (stage),Within-stage spread (share low / high-or-critical)
+Elastic,2532,0.039,Advanced Intrusion: 27% low / 25% high-or-critical; Command and Control: 24% low / 27% high-or-critical; Credential Access: 13% low / 44% high-or-critical; Exploitation: 20% low / 32% high-or-critical; Impact / Availability: 24% low / 27% high-or-critical; Reconnaissance: 41% low / 15% high-or-critical
+Sigma,2995,0.038,Advanced Intrusion: 9% low / 48% high-or-critical; Command and Control: 6% low / 46% high-or-critical; Credential Access: 7% low / 56% high-or-critical; Exploitation: 6% low / 52% high-or-critical; Impact / Availability: 13% low / 29% high-or-critical; Reconnaissance: 26% low / 29% high-or-critical

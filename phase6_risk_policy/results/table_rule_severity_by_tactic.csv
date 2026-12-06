@@ -1,0 +1,14 @@
+source,Elastic,Elastic,Elastic,Sigma,Sigma,Sigma
+,count,mean,median,count,mean,median
+tactic,,,,,,
+collection,131,4.68,4.7,110,4.98,4.7
+command-and-control,237,4.78,4.7,249,5.86,4.7
+credential-access,353,5.55,4.7,350,6.12,7.3
+discovery,213,4.05,4.7,238,4.75,4.7
+execution,510,5.01,4.7,803,6.0,7.3
+exfiltration,100,4.02,4.7,77,4.97,4.7
+impact,147,4.79,4.7,149,5.17,4.7
+initial-access,299,5.23,4.7,203,5.74,4.7
+lateral-movement,148,4.82,4.7,145,6.17,7.3
+persistence,546,4.67,4.7,729,5.84,4.7
+reconnaissance,23,3.34,2.1,23,5.49,4.7

@@ -1,0 +1,5 @@
+Reference,Spearman rho,p,Kendall tau,Lowest stage,Highest stage
+Elastic,-0.143,0.787,-0.333,Reconnaissance,Credential Access
+Sigma,0.029,0.957,-0.067,Reconnaissance,Credential Access
+All rules,0.029,0.957,-0.067,Reconnaissance,Credential Access
+Raters,0.829,0.042,0.733,Reconnaissance,Advanced Intrusion
