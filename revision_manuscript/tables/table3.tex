@@ -1,0 +1,24 @@
+% Table 3 (tab:leakage) of the manuscript; included in main.tex with \input{table3}
+\begin{table}[!htbp]
+\caption{Random Forest detection on CIC-IDS2017 under the leakage-control protocols (95\% bootstrap confidence intervals).}\label{tab:leakage}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrcc@{}}
+\toprule
+Protocol & Train & Test & Accuracy & Macro-F1 \\
+\midrule
+A (submitted split) & 320,000 & 80,000 & 0.9952 [0.9948, 0.9957] & 0.7423 [0.7296, 0.7552] \\
+A, preprocessing fitted on training & 320,000 & 80,000 & 0.9951 [0.9946, 0.9956] & 0.7415 [0.7291, 0.7546] \\
+B (leakage-controlled) & 305,135 & 74,266 & 0.9946 [0.9940, 0.9951] & 0.7374 [0.7248, 0.7500] \\
+B-near (3 significant figures) & 295,266 & 70,657 & 0.9932 [0.9926, 0.9937] & 0.7346 [0.7218, 0.7471] \\
+C (time-ordered within day) & 305,355 & 74,046 & 0.9848 [0.9840, 0.9856] & 0.7358 [0.7224, 0.7482] \\
+B without Destination Port & 305,135 & 74,266 & 0.9917 [0.9911, 0.9924] & 0.7243 [0.7115, 0.7376] \\
+D (all rare-class flows)$^{\dagger}$ & 307,501 & 74,895 & 0.9921 [0.9915, 0.9927] & 0.8721 [0.8355, 0.9023] \\
+\bottomrule
+\end{tabular}
+\begin{minipage}{0.9\linewidth}
+\vspace{3pt}\scriptsize
+$^{\dagger}$D includes Heartbleed and more rare-class flows, so its macro-F1 is not directly comparable with the other rows.
+\end{minipage}
+\end{table}

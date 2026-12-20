@@ -1,0 +1,36 @@
+% Table 8 (tab:cross-dataset) of the manuscript; included in main.tex with \input{table8}
+\begin{table}[!htbp]
+\caption{Detection, calibration, and confidence-based review routing for the Random Forest detector across both benchmarks (CIC-IDS2017: submitted split). Calibration metrics are means over five repeats of two-fold cross-fitting; CIC-IDS2017 accuracy already exceeds 95\% without review.}\label{tab:cross-dataset}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Metric & CIC-IDS2017 & UNSW-NB15 (official) & UNSW-NB15 (conservative) \\
+\midrule
+Test events & 80,000 & 82,332 & 53,915 \\
+Raw-label accuracy & 0.995 & 0.681 & 0.667 \\
+Macro-F1 & 0.742 & 0.480 & 0.529 \\
+Weighted-F1 & 0.996 & 0.732 & 0.718 \\
+Stage-mapping accuracy & 0.996 & 0.695 & 0.685 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Raw confidence (maximum class probability)}} \\
+Expected calibration error & 0.005 & 0.113 & 0.121 \\
+Brier score & 0.008 & 0.364 & 0.384 \\
+Error-detection AUROC & 0.979 & 0.923 & 0.882 \\
+Review fraction (conf \(<\) 0.70) & 0.008 & 0.328 & 0.353 \\
+Error capture (conf \(<\) 0.70) & 0.647 & 0.766 & 0.728 \\
+Retained accuracy after routing (conf \(\geq\) 0.70) & 0.998 & 0.889 & 0.860 \\
+Review needed for 95\% retained accuracy & --- & 0.401 & 0.461 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Per-class top-label isotonic calibration (out of fold)}} \\
+Expected calibration error & 0.001 & 0.002 & 0.004 \\
+Brier score & 0.004 & 0.256 & 0.255 \\
+Error-detection AUROC & 0.983 & 0.961 & 0.939 \\
+Review fraction (conf \(<\) 0.70) & 0.005 & 0.397 & 0.430 \\
+Error capture (conf \(<\) 0.70) & 0.709 & 0.966 & 0.953 \\
+Retained accuracy after routing (conf \(\geq\) 0.70) & 0.999 & 0.982 & 0.972 \\
+Review needed for 95\% retained accuracy & --- & 0.348 & 0.392 \\
+\bottomrule
+\end{tabular}
+\end{table}

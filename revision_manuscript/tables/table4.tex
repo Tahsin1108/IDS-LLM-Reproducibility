@@ -1,0 +1,20 @@
+% Table 4 (tab:risk-zones) of the manuscript; included in main.tex with \input{table4}
+\begin{table}[!htbp]
+\caption{Attack-stage severities and the response zones reached by a high-confidence event (confidence just below 1.0) at each asset-criticality factor. Zones include their lower bound, so at confidence exactly 1.0 and A = 1.0 an Impact event (7.0) reaches Isolation and an Advanced Intrusion event (8.5) reaches Critical Escalation. Heartbleed has no prediction in any evaluated set; Section~\ref{sec:res-policy} reports its ATT\&CK-implied stage.}\label{tab:risk-zones}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llclll@{}}
+\toprule
+Stage & Representative Raw Labels & Severity & Zone (A = 1.0) & Zone (A = 1.2) & Justification \\
+\midrule
+Normal & Benign & 0.0 & Monitor & Monitor & No risk; benign. \\
+Reconnaissance & PortScan & 3.0 & Alert & Alert & Signals hostile intent. \\
+Credential Access & FTP-Patator, SSH-Patator & 6.0 & Block & Isolation & Enables lateral movement. \\
+Web Exploitation & Web Attack (BF, XSS, SQLi) & 6.5 & Block & Isolation & Unauthorized access risk. \\
+Impact / Availability & DDoS, DoS variants, Heartbleed & 7.0 & Block & Isolation & Service disruption. \\
+Command and Control & Bot & 8.0 & Isolation & Critical & Active remote foothold. \\
+Advanced Intrusion & Infiltration & 8.5 & Isolation & Critical & Deep System Compromise. \\
+\bottomrule
+\end{tabular}
+\end{table}

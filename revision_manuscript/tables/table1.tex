@@ -1,0 +1,22 @@
+% Table 1 (tab:related-comparison) of the manuscript; included in main.tex with \input{table1}
+\begin{table*}[t]
+\caption{Comparison with closely related LLM-based explanation systems for intrusion detection (as reported in each publication).}
+\label{tab:related-comparison}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{@{}P{1.45cm}P{2.1cm}YP{1.75cm}P{2.0cm}P{2.3cm}Y@{}}
+\toprule
+\textbf{Work} & \textbf{Detector and data} & \textbf{Evidence given to the LLM} & \textbf{LLM} & \textbf{Check of LLM output} & \textbf{Risk/action and uncertainty} & \textbf{Evaluation of explanations} \\
+\midrule
+HuntGPT \cite{ref12} & Random Forest; KDD'99 & SHAP and LIME factors, packet data & GPT-3.5 Turbo (API) & None & Free-text action suggestions; no uncertainty & Security-knowledge questions and readability; no faithfulness test \\\addlinespace[3pt]
+eX-NIDS \cite{ref13} & Unspecified ML NIDS; 50 malicious flows of NF-CSE-CIC-IDS2018-v2 & Flow features plus feature definitions, protocols, geolocation, threat intelligence, flow history & Llama-3-70B, GPT-4 & None (manual review) & None & Two experts: correctness, feature and factual consistency; flagged attacks only \\\addlinespace[3pt]
+HiFi-XAI \cite{ref14} & Five IDS models; CICIDS2017, CICIoT2023 & Dependency-aware conditional Shapley attributions & Fine-tuned LLM & Not reported & Not reported & Attribution fidelity by feature ablation; deployment on Raspberry Pi 4 \\\addlinespace[3pt]
+Padín-Torrente et al. \cite{ref16} & Autoencoder anomaly detector; enterprise traffic & Anomaly outputs, SHAP attributions, expert feedback & Several local LLMs & None & None & Rubric-based LLM-as-a-judge \\\addlinespace[3pt]
+DeepFaith \cite{ref15} & Reinforcement-learning defence; simulated APT testbed & Stage probabilities, belief state, action, salient subgraph, timestamps, rationale; stage confidence & LLaMA-2-13B and 3--7B models & Claim-level faithfulness score; regeneration below 0.8 & Explains the upstream action; maximum-probability stage confidence & Self-defined claim-level faithfulness and unsupported-claim rate; upstream outputs assumed correct; no human evaluation \\\addlinespace[3pt]
+\midrule
+This work & Random Forest; CIC-IDS2017 (leakage-controlled) and UNSW-NB15 (two splits) & Predicted label, confidence (calibrated in the CIC-IDS2017 reports), review flag, stage, risk, zone, action, top-5 TreeSHAP attributions & Qwen2.5-1.5B (local) & Rule-based contract verifier; contract report rendered deterministically & Rule-based policy justified against ATT\&CK and practitioner benchmarks, sensitivity-tested; per-class isotonic calibration, review below 0.70 & A0--A4 ablation on correct and misclassified events of both datasets; strict slot check; claim-level NLI with two models; blind human labels \\
+\bottomrule
+\end{tabularx}
+\end{table*}

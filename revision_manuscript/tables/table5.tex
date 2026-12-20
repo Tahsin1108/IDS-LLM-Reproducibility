@@ -1,0 +1,20 @@
+% Table 5 (tab:rare-classes) of the manuscript; included in main.tex with \input{table5}
+\begin{table}[!htbp]
+\caption{Targeted rare-class audit on the CIC-IDS2017 test set: submitted split and Protocol D, which retains every rare-class flow (recall with 95\% Wilson interval).}\label{tab:rare-classes}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Submitted split} & \multicolumn{2}{c}{Protocol D} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-6}
+Named Rare Class & Test Events & Correct & Mean Confidence & Test Events & Recall \\
+\midrule
+Heartbleed & 0 & --- & --- & 2 & 1.00 [0.34, 1.00] \\
+Infiltration & 1 & 0 & 0.73 & 7 & 0.86 [0.49, 0.97] \\
+Web Attack -- SQL Injection & 1 & 0 & 0.37 & 4 & 0.25 [0.05, 0.70] \\
+Web Attack -- XSS & 39 & 12 & 0.65 & 130 & 0.51 [0.42, 0.59] \\
+Web Attack -- Brute Force & 90 & 64 & 0.76 & 292 & 0.65 [0.59, 0.70] \\
+\bottomrule
+\end{tabular}
+\end{table}

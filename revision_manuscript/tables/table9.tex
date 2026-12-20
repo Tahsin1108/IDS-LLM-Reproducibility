@@ -1,0 +1,23 @@
+% Table 9 (tab:ablation) of the manuscript; included in main.tex with \input{table9}
+\begin{table}[!htbp]
+\caption{Structural and contract metrics of the reporting ablation on the UNSW-NB15 set (300 events; 150 correct, 150 misclassified). All values are percentages except mean words. Rule-flagged is the lexical unsupported-content screen; A4 text is the deterministic rendering for every event.}\label{tab:ablation}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Configuration & Strict structure & Prediction contract & Evidence contract & Rule-flagged & Honesty & Token-limit & Mean words \\
+\midrule
+A0 Template & 100.0 & 0.0 & 100.0 & 0.0 & 100.0 & 0.0 & 111 \\
+A1 Unconstrained & 100.0 & 4.3 & 0.0 & 91.0 & 100.0 & 0.0 & 180 \\
+A2 No SHAP & 0.0 & 0.0 & 99.7 & 34.7 & 100.0 & 0.0 & 108 \\
+A3 Full evidence & 0.0 & 42.0 & 19.3 & 2.0 & 99.3 & 7.0 & 158 \\
+A4 Verified & 100.0 & 100.0 & 100.0 & 0.0 & 100.0 & 0.0 & 126 \\
+\bottomrule
+\end{tabular}
+\begin{minipage}{\linewidth}
+\vspace{4pt}
+\scriptsize
+Strict structure requires the six required headings in the correct order and the absence of an additional report title. A3 satisfies the heading requirement in 53.3\% of reports but adds a title in 100\%, so its strict rate is zero; this reflects cosmetic instruction-following failure by the 1.5B model rather than missing sections. A0's prediction-contract rate reflects a single omitted field (the uncertainty score); all other contract components are satisfied in 100\% of A0 reports.
+\end{minipage}
+\end{table}

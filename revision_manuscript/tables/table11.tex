@@ -1,0 +1,25 @@
+% Table 11 (tab:nli) of the manuscript; included in main.tex with \input{table11}
+\begin{table}[!htbp]
+\caption{Claim-level semantic faithfulness (NLI ensemble) and human-calibrated rates. Supported / not supported / contradicted, as percentages of claims; 95\% Wilson intervals for the supported share.}\label{tab:nli}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrcccc@{}}
+\toprule
+Dataset and configuration & Claims & NLI supported & NLI not supported & NLI contradicted & Human-calibrated (S / N / C) \\
+\midrule
+UNSW-NB15 A0 Template & 3,000 & 99.9 [99.8, 100.0] & 0.0 & 0.1 & --- \\
+UNSW-NB15 A1 Unconstrained & 3,626 & 87.0 [85.9, 88.1] & 12.1 & 0.9 & 85.6 / 11.5 / 2.9 \\
+UNSW-NB15 A2 No SHAP & 2,211 & 92.3 [91.1, 93.3] & 6.2 & 1.5 & 89.2 / 7.4 / 3.3 \\
+UNSW-NB15 A3 Full evidence & 3,947 & 96.3 [95.6, 96.8] & 3.3 & 0.4 & 91.7 / 5.3 / 3.0 \\
+UNSW-NB15 A4 Verified & 3,000 & 99.8 [99.5, 99.9] & 0.1 & 0.1 & --- \\
+\midrule
+CIC-IDS2017 A0 Template & 3,000 & 99.9 [99.8, 100.0] & 0.0 & 0.1 & --- \\
+CIC-IDS2017 A1 Unconstrained & 3,473 & 86.4 [85.2, 87.5] & 12.8 & 0.8 & 85.1 / 12.0 / 2.9 \\
+CIC-IDS2017 A2 No SHAP & 2,040 & 84.8 [83.1, 86.2] & 10.1 & 5.1 & 84.7 / 10.6 / 4.7 \\
+CIC-IDS2017 A3 Full evidence & 3,974 & 97.1 [96.6, 97.6] & 1.7 & 1.2 & 92.4 / 4.2 / 3.4 \\
+CIC-IDS2017 A4 Verified & 3,000 & 99.1 [98.7, 99.4] & 0.2 & 0.7 & --- \\
+CIC-IDS2017 C Original prompt & 3,398 & 53.7 [52.0, 55.4] & 44.9 & 1.4 & 63.4 / 34.5 / 2.2 \\
+\bottomrule
+\end{tabular}
+\end{table}

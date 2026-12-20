@@ -2,9 +2,14 @@
 
 This repository contains the reproducibility package for the paper:
 
-**From Intrusion Detection to Evidence-Grounded Incident Reporting: An Explainable AI and Large Language Model Framework**
+**An Explainable AI and LLM Framework for Evidence-Grounded Intrusion Detection and Risk-Aware Incident Reporting**
 
 The primary experiment uses CIC-IDS2017, Random Forest classification, per-instance SHAP evidence, transparent risk scoring, and evidence-constrained LLM reporting. Independent cross-dataset validation was subsequently conducted on UNSW-NB15.
+
+## Versions
+
+- `v1.0-paper-submission`: the package as submitted. Its figures are in `figures/` and its tables in `artifacts/results/`.
+- `v4.0-revision`: the package for the revised manuscript. It adds the revision analyses listed below and the revised paper's figures, tables and supporting scripts in `revision_manuscript/` (see `revision_manuscript/README.md`).
 
 ## Main components
 
@@ -59,3 +64,15 @@ The validation includes:
 See:
 
 `CROSS_DATASET_VALIDATION.md`
+
+## Revision analyses (`v4.0-revision`)
+
+| Analysis | Folder |
+|---|---|
+| Strict factual-consistency check of the A0–A4 reports | `datasets/unsw_nb15/strict_factual/` |
+| Leakage-controlled CIC-IDS2017 protocols | `datasets/cicids2017/phase2_leakage/` |
+| Confidence calibration and review routing | `datasets/cicids2017/phase3_calibration/`, `datasets/unsw_nb15/phase3_calibration/` |
+| CIC-IDS2017 report ablation on correct and misclassified events | `datasets/cicids2017/phase4_reports/` |
+| Claim-level semantic faithfulness (NLI models and human labels) | `phase5_semantic_faithfulness/` |
+| Risk-policy and stage-mapping justification and sensitivity | `phase6_risk_policy/` |
+| Figures, tables and supporting scripts of the revised manuscript | `revision_manuscript/` |

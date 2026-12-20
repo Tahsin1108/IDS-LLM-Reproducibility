@@ -1,0 +1,27 @@
+% Table 10 (tab:strict) of the manuscript; included in main.tex with \input{table10}
+\begin{table}[!htbp]
+\caption{Strict factual consistency of the reports on both datasets (300 reports per configuration and dataset; 150 correct and 150 misclassified events). Pass = all five criteria (label, stage, action, risk score, no out-of-evidence feature); 95\% Wilson intervals; $p$ from Fisher's exact test.}\label{tab:strict}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llccccccc@{}}
+\toprule
+Dataset & Configuration & Pass & Extended pass & Contradicts$^{*}$ & Omission only$^{*}$ & Pass, correct & Pass, misclassified & $p$ \\
+\midrule
+UNSW-NB15 & A0 / A4 & 100.0 & 100.0 & 0.0 & 0.0 & 100.0 & 100.0 & --- \\
+ & A1 Unconstrained & 19.0 [15.0, 23.8] & 17.0 & 16.3 & 66.3 & 28.7 & 9.3 & $<$0.001 \\
+ & A2 No SHAP & 47.0 [41.4, 52.6] & 45.0 & 0.0 & 53.0 & 51.3 & 42.7 & 0.165 \\
+ & A3 Full evidence & 80.0 [75.1, 84.1] & 76.0 & 2.0 & 19.3 & 86.7 & 73.3 & 0.006 \\
+\midrule
+CIC-IDS2017 & A0 / A4 & 100.0 & 100.0 & 0.0 & 0.0 & 100.0 & 100.0 & --- \\
+ & A1 Unconstrained & 26.7 [22.0, 31.9] & 25.0 & 6.3 & 67.3 & 28.0 & 25.3 & 0.70 \\
+ & A2 No SHAP & 18.7 [14.7, 23.5] & 13.0 & 2.3 & 79.7 & 16.7 & 20.7 & 0.46 \\
+ & A3 Full evidence & 78.7 [73.7, 82.9] & 69.0 & 3.0 & 20.0 & 80.0 & 77.3 & 0.67 \\
+ & C Original prompt & 65.3 [59.8, 70.5] & --- & 13.7 & 21.0 & 58.7 & 72.0 & 0.021 \\
+\bottomrule
+\end{tabular}
+\begin{minipage}{\linewidth}
+\vspace{3pt}\scriptsize
+Values are percentages. $^{*}$Contradicts = contradicts any checked field (including confidence, review decision, or SHAP direction); omission only = fails the five criteria without any contradiction. A report can pass the five criteria and still contradict an extended field, so the columns need not sum to 100. Prompt C supplies no zone or review decision, so the extended check does not apply to it.
+\end{minipage}
+\end{table}

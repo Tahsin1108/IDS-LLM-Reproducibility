@@ -1,0 +1,24 @@
+% Table 2 (tab:model-comparison) of the manuscript; included in main.tex with \input{table2}
+\begin{table}[h]
+\caption{Seven-model comparison on the CIC-IDS2017 test set.}
+\label{tab:model-comparison}
+\centering
+
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+
+\begin{tabular}{@{}clccc@{}}
+\toprule
+Rank & Model & Accuracy & Macro-F1 & Weighted-F1 \\
+\midrule
+1 & Decision Tree & 0.9969 & 0.8065 & 0.9970 \\
+2 & Random Forest & 0.9952 & 0.7423 & 0.9959 \\
+3 & MLP (1 hidden layer) & 0.9925 & 0.6626 & 0.9916 \\
+4 & Extra Trees & 0.9529 & 0.6244 & 0.9681 \\
+5 & Hist. Gradient Boosting & 0.9804 & 0.6010 & 0.9870 \\
+6 & Logistic Regression & 0.8270 & 0.3854 & 0.8812 \\
+7 & Linear SVM (SGD) & 0.9217 & 0.3774 & 0.9418 \\
+\bottomrule
+\end{tabular}
+
+\end{table}

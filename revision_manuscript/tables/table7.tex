@@ -1,0 +1,23 @@
+% Table 7 (tab:unsw-mapping) of the manuscript; included in main.tex with \input{table7}
+\begin{table}[!htbp]
+\caption{Mapping of UNSW-NB15 attack categories to the operational stage taxonomy.}\label{tab:unsw-mapping}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llcl@{}}
+\toprule
+Category & Stage & Severity & Rationale \\
+\midrule
+Normal & Normal & 0.0 & Legitimate traffic; no attack stage. \\
+Analysis & Reconnaissance & 3.0 & Information gathering and discovery. \\
+Reconnaissance & Reconnaissance & 3.0 & Network and service discovery. \\
+Exploits & Exploitation & 6.5 & Direct vulnerability exploitation. \\
+Fuzzers & Exploitation & 6.5 & Malformed inputs probing exploitable behavior. \\
+Generic & Exploitation & 6.5 & Attacks on cryptographic/protocol mechanisms. \\
+DoS & Impact / Availability & 7.0 & Service-availability impact. \\
+Backdoor & Command and Control & 8.0 & Post-compromise remote access. \\
+Shellcode & Advanced Intrusion & 8.5 & Code-execution behavior. \\
+Worms & Advanced Intrusion & 8.5 & Self-propagating compromise. \\
+\bottomrule
+\end{tabular}
+\end{table}

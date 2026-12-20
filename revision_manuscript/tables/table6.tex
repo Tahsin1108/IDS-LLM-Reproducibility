@@ -1,0 +1,23 @@
+% Table 6 (tab:uncertainty) of the manuscript; included in main.tex with \input{table6}
+\begin{table}[!htbp]
+\caption{Probability-quality and uncertainty-utility comparison between the Decision Tree and the Random Forest (CIC-IDS2017, full test set).}\label{tab:uncertainty}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Metric & Decision Tree & Random Forest \\
+\midrule
+Accuracy & 0.9969 & 0.9952 \\
+Macro-F1 & 0.8065 & 0.7423 \\
+Mean maximum confidence & 0.9998 & 0.9903 \\
+Mean confidence on errors & 0.9717 & 0.6829 \\
+Errors made above 0.99 confidence & 89.6\% & 8.4\% \\
+Error-detection AUROC & 0.7206 & 0.9789 \\
+Error-detection AUPRC & 0.1528 & 0.3910 \\
+Events reviewed at conf. \(<\) 0.70 & 0.01\% & 0.79\% \\
+Errors captured at conf. \(<\) 0.70 & 2.4\% & 64.7\% \\
+Retained accuracy at conf. \(\geq\) 0.70 & 0.9970 & 0.9983 \\
+\bottomrule
+\end{tabular}
+\end{table}
